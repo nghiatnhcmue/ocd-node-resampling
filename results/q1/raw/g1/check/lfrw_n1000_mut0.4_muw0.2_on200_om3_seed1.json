@@ -1,0 +1,10 @@
+{
+ "status": "ok",
+ "net_id": "lfrw_n1000_mut0.4_muw0.2_on200_om3_seed1",
+ "identical": true,
+ "merges": 999,
+ "seconds": {
+  "fast": 157.77692056796513,
+  "pot": 534.3540164560545
+ }
+}

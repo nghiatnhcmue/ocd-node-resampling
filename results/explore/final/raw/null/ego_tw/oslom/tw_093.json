@@ -1,0 +1,245 @@
+{
+ "status": "ok",
+ "kind": "null",
+ "dataset": "ego_tw",
+ "net_id": "tw_093",
+ "method": "oslom",
+ "n": 228,
+ "cover": [],
+ "ref": [],
+ "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+ "alpha": 0.02,
+ "kept": {
+  "raw": 0,
+  "ref": 0
+ },
+ "kept_folds": {
+  "raw": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ref": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 46,
+   "detect_seconds": 9.422322123980848,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.1481013391166925e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.156019374728203e-06
+   }
+  },
+  {
+   "fold": 1,
+   "nodes": 46,
+   "detect_seconds": 8.592455295001855,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.2913998691365123e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.335997462272644e-06
+   }
+  },
+  {
+   "fold": 2,
+   "nodes": 46,
+   "detect_seconds": 8.374018192000221,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.22420203499496e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.1660019885748625e-06
+   }
+  },
+  {
+   "fold": 3,
+   "nodes": 45,
+   "detect_seconds": 8.685857968986966,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.2552994778379798e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.5669945646077394e-06
+   }
+  },
+  {
+   "fold": 4,
+   "nodes": 45,
+   "detect_seconds": 8.786488382000243,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.631999086588621e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 5.4000120144337416e-06
+   }
+  }
+ ],
+ "fold_sizes": [
+  46,
+  46,
+  46,
+  45,
+  45
+ ],
+ "null_threshold_stored": false,
+ "tops": {
+  "raw": {
+   "C": [],
+   "FRAC_C": []
+  },
+  "ref": {
+   "C": []
+  }
+ },
+ "cells": {
+  "raw": [],
+  "ref": []
+ },
+ "thresholds": {
+  "E": 0.5,
+  "C": 0.5,
+  "Q05": 1.3010299956639813,
+  "LFM": 0.5,
+  "D": null,
+  "D_floor": 0.5,
+  "FRAC_D": null,
+  "PRAW_D": null,
+  "R_D": null,
+  "FRAC_C": 0.15
+ },
+ "adds": {
+  "E": [],
+  "C": [],
+  "Q05": [],
+  "LFM": [],
+  "D": [],
+  "D_floor": [],
+  "FRAC_D": [],
+  "PRAW_D": [],
+  "R_D": [],
+  "FRAC_C": []
+ },
+ "seconds": {
+  "detect": 9.875126491999254,
+  "layer": 0.0007707070035394281,
+  "folds": 44.342482216015924
+ },
+ "rates": {
+  "E": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "Q05": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "LFM": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D_floor": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "PRAW_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "R_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "OSLOM_R": {
+   "F_nodes": 0.0
+  },
+  "CAS": {
+   "F_nodes": 0.0
+  },
+  "CAS_ADD": {
+   "F_nodes": 0.0
+  }
+ }
+}

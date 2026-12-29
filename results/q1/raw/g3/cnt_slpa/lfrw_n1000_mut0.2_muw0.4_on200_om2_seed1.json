@@ -1,0 +1,479 @@
+{
+ "status": "ok",
+ "base": "cnt_slpa",
+ "net_id": "lfrw_n1000_mut0.2_muw0.4_on200_om2_seed1",
+ "thresholds": {
+  "FN": 1.4127633261581767,
+  "NR": 1.2382280209939218
+ },
+ "cases": [
+  {
+   "mech": "uniform",
+   "rate": 0.1,
+   "seed": 0,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 8,
+      "overlap": 24
+     },
+     "tp": {
+      "unassigned": 3,
+      "overlap": 7
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 2,
+      "other": 18
+     },
+     "bonus": 12
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 8,
+      "overlap": 24
+     },
+     "tp": {
+      "unassigned": 3,
+      "overlap": 7
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 2,
+      "other": 27
+     },
+     "bonus": 12
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.1,
+   "seed": 1,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 9,
+      "overlap": 23
+     },
+     "tp": {
+      "unassigned": 1,
+      "overlap": 5
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 19
+     },
+     "bonus": 11
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 9,
+      "overlap": 23
+     },
+     "tp": {
+      "unassigned": 1,
+      "overlap": 5
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 23
+     },
+     "bonus": 12
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.1,
+   "seed": 2,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 7,
+      "overlap": 25
+     },
+     "tp": {
+      "unassigned": 2,
+      "overlap": 6
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 2,
+      "other": 17
+     },
+     "bonus": 11
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 7,
+      "overlap": 25
+     },
+     "tp": {
+      "unassigned": 3,
+      "overlap": 6
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 2,
+      "other": 21
+     },
+     "bonus": 12
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.2,
+   "seed": 0,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 23,
+      "overlap": 42
+     },
+     "tp": {
+      "unassigned": 7,
+      "overlap": 8
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 1,
+      "other": 20
+     },
+     "bonus": 11
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 23,
+      "overlap": 42
+     },
+     "tp": {
+      "unassigned": 8,
+      "overlap": 8
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 3,
+      "other": 29
+     },
+     "bonus": 12
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.2,
+   "seed": 1,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 28,
+      "overlap": 37
+     },
+     "tp": {
+      "unassigned": 5,
+      "overlap": 6
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 1,
+      "other": 17
+     },
+     "bonus": 10
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 28,
+      "overlap": 37
+     },
+     "tp": {
+      "unassigned": 7,
+      "overlap": 10
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 1,
+      "other": 31
+     },
+     "bonus": 11
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.2,
+   "seed": 2,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 23,
+      "overlap": 42
+     },
+     "tp": {
+      "unassigned": 8,
+      "overlap": 8
+     },
+     "fp": {
+      "unassigned": 4,
+      "overlap": 0,
+      "other": 20
+     },
+     "bonus": 12
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 23,
+      "overlap": 42
+     },
+     "tp": {
+      "unassigned": 9,
+      "overlap": 8
+     },
+     "fp": {
+      "unassigned": 4,
+      "overlap": 1,
+      "other": 28
+     },
+     "bonus": 12
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.3,
+   "seed": 0,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 31,
+      "overlap": 66
+     },
+     "tp": {
+      "unassigned": 10,
+      "overlap": 17
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 4,
+      "other": 23
+     },
+     "bonus": 11
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 31,
+      "overlap": 66
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 18
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 5,
+      "other": 31
+     },
+     "bonus": 11
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.3,
+   "seed": 1,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 44,
+      "overlap": 53
+     },
+     "tp": {
+      "unassigned": 17,
+      "overlap": 4
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 2,
+      "other": 24
+     },
+     "bonus": 12
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 44,
+      "overlap": 53
+     },
+     "tp": {
+      "unassigned": 18,
+      "overlap": 6
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 3,
+      "other": 28
+     },
+     "bonus": 12
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.3,
+   "seed": 2,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 42,
+      "overlap": 55
+     },
+     "tp": {
+      "unassigned": 8,
+      "overlap": 14
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 4,
+      "other": 20
+     },
+     "bonus": 10
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 42,
+      "overlap": 55
+     },
+     "tp": {
+      "unassigned": 8,
+      "overlap": 16
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 5,
+      "other": 28
+     },
+     "bonus": 11
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.5,
+   "seed": 0,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 90,
+      "overlap": 72
+     },
+     "tp": {
+      "unassigned": 23,
+      "overlap": 12
+     },
+     "fp": {
+      "unassigned": 6,
+      "overlap": 4,
+      "other": 19
+     },
+     "bonus": 12
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 90,
+      "overlap": 72
+     },
+     "tp": {
+      "unassigned": 26,
+      "overlap": 17
+     },
+     "fp": {
+      "unassigned": 7,
+      "overlap": 6,
+      "other": 32
+     },
+     "bonus": 14
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.5,
+   "seed": 1,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 93,
+      "overlap": 69
+     },
+     "tp": {
+      "unassigned": 28,
+      "overlap": 11
+     },
+     "fp": {
+      "unassigned": 4,
+      "overlap": 4,
+      "other": 23
+     },
+     "bonus": 10
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 93,
+      "overlap": 69
+     },
+     "tp": {
+      "unassigned": 30,
+      "overlap": 13
+     },
+     "fp": {
+      "unassigned": 5,
+      "overlap": 4,
+      "other": 30
+     },
+     "bonus": 13
+    }
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.5,
+   "seed": 2,
+   "grade": {
+    "FN": {
+     "hidden": {
+      "unassigned": 93,
+      "overlap": 69
+     },
+     "tp": {
+      "unassigned": 25,
+      "overlap": 12
+     },
+     "fp": {
+      "unassigned": 3,
+      "overlap": 4,
+      "other": 23
+     },
+     "bonus": 12
+    },
+    "NR": {
+     "hidden": {
+      "unassigned": 93,
+      "overlap": 69
+     },
+     "tp": {
+      "unassigned": 28,
+      "overlap": 15
+     },
+     "fp": {
+      "unassigned": 3,
+      "overlap": 6,
+      "other": 30
+     },
+     "bonus": 12
+    }
+   }
+  }
+ ]
+}

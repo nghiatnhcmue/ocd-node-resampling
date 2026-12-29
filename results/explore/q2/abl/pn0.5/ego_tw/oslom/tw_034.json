@@ -1,0 +1,172 @@
+{
+ "status": "ok",
+ "kind": "pn0.5",
+ "dataset": "ego_tw",
+ "net_id": "tw_034",
+ "method": "oslom",
+ "n": 206,
+ "cover_source": "E34",
+ "cover": [
+  [
+   35,
+   93
+  ]
+ ],
+ "detector_error": null,
+ "alpha": 0.02,
+ "floor": 0.5,
+ "kept": 1,
+ "kept_folds": [
+  0,
+  1,
+  0,
+  1,
+  1
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 42,
+   "K": 0,
+   "kept": 0,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed"
+  },
+  {
+   "fold": 1,
+   "nodes": 41,
+   "K": 1,
+   "kept": 1,
+   "detector_error": null
+  },
+  {
+   "fold": 2,
+   "nodes": 41,
+   "K": 0,
+   "kept": 0,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed"
+  },
+  {
+   "fold": 3,
+   "nodes": 41,
+   "K": 2,
+   "kept": 1,
+   "detector_error": null
+  },
+  {
+   "fold": 4,
+   "nodes": 41,
+   "K": 2,
+   "kept": 1,
+   "detector_error": null
+  }
+ ],
+ "thresholds": {
+  "NR": 0.5,
+  "RAWP": 0.5,
+  "NR_BH": 0.5,
+  "NR_COMP": 0.5,
+  "NR_JOINT": 0.5,
+  "NR_JMEAN": 0.5,
+  "NR_JUNW": 0.5,
+  "FT13": 1.3010299956639813,
+  "FT05": 0.5,
+  "FN": 0.5
+ },
+ "adds": {
+  "NR": [],
+  "RAWP": [],
+  "NR_BH": [],
+  "NR_COMP": [],
+  "NR_JOINT": [],
+  "NR_JMEAN": [],
+  "NR_JUNW": [],
+  "FT13": [],
+  "FT05": [],
+  "FN": []
+ },
+ "preservation": [],
+ "seconds": {
+  "base": {
+   "ccm": 0.037845753016881645,
+   "panjer": 0.004390693968161941,
+   "em": 0.008880407083779573,
+   "bh": 0.0020431869197636843,
+   "joint": 0.015254755970090628
+  },
+  "folds": {
+   "redraw": 0.2925082439323887,
+   "detect": 29.197453461936675,
+   "ccm": 0.09390014212112874,
+   "panjer": 0.012236792012117803,
+   "em": 0.023143410915508866,
+   "bh": 0.0068767539924010634,
+   "joint": 0.05274788988754153
+  },
+  "total": 30.99906489404384
+ },
+ "repro": {
+  "NR": {
+   "adds": true,
+   "threshold": true
+  },
+  "RAWP": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT13": {
+   "adds": true,
+   "threshold": true
+  },
+  "FN": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT05": {
+   "adds": true,
+   "threshold": true
+  }
+ },
+ "F_size": 103,
+ "rates": {
+  "NR": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "RAWP": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_BH": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_COMP": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_JOINT": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_JMEAN": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_JUNW": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "FT13": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "FT05": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "FN": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "job": [
+  "abl",
+  "net",
+  "ego_tw",
+  "tw_092",
+  "oslom"
+ ],
+ "status": "error",
+ "exit_code": 1,
+ "time_limit": 21600,
+ "seconds": 6.6013102531433105
+}

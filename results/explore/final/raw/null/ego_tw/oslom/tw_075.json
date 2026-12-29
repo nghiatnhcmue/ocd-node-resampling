@@ -1,0 +1,245 @@
+{
+ "status": "ok",
+ "kind": "null",
+ "dataset": "ego_tw",
+ "net_id": "tw_075",
+ "method": "oslom",
+ "n": 230,
+ "cover": [],
+ "ref": [],
+ "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+ "alpha": 0.02,
+ "kept": {
+  "raw": 0,
+  "ref": 0
+ },
+ "kept_folds": {
+  "raw": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ref": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 46,
+   "detect_seconds": 4.402718577010091,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.2621988793835044e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 6.471993401646614e-06
+   }
+  },
+  {
+   "fold": 1,
+   "nodes": 46,
+   "detect_seconds": 4.510853009996936,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.6410998543724418e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 5.120004061609507e-06
+   }
+  },
+  {
+   "fold": 2,
+   "nodes": 46,
+   "detect_seconds": 4.46010126901092,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.1992018446326256e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.6069832276552916e-06
+   }
+  },
+  {
+   "fold": 3,
+   "nodes": 46,
+   "detect_seconds": 4.789660417998675,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.302299253642559e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.6159763112664223e-06
+   }
+  },
+  {
+   "fold": 4,
+   "nodes": 46,
+   "detect_seconds": 4.509945144003723,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.2293010260909796e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.897002898156643e-06
+   }
+  }
+ ],
+ "fold_sizes": [
+  46,
+  46,
+  46,
+  46,
+  46
+ ],
+ "null_threshold_stored": false,
+ "tops": {
+  "raw": {
+   "C": [],
+   "FRAC_C": []
+  },
+  "ref": {
+   "C": []
+  }
+ },
+ "cells": {
+  "raw": [],
+  "ref": []
+ },
+ "thresholds": {
+  "E": 0.5,
+  "C": 0.5,
+  "Q05": 1.3010299956639813,
+  "LFM": 0.5,
+  "D": null,
+  "D_floor": 0.5,
+  "FRAC_D": null,
+  "PRAW_D": null,
+  "R_D": null,
+  "FRAC_C": 0.15
+ },
+ "adds": {
+  "E": [],
+  "C": [],
+  "Q05": [],
+  "LFM": [],
+  "D": [],
+  "D_floor": [],
+  "FRAC_D": [],
+  "PRAW_D": [],
+  "R_D": [],
+  "FRAC_C": []
+ },
+ "seconds": {
+  "detect": 5.002504481992219,
+  "layer": 0.0007500870269723237,
+  "folds": 22.99276894101058
+ },
+ "rates": {
+  "E": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "Q05": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "LFM": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D_floor": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "PRAW_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "R_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "OSLOM_R": {
+   "F_nodes": 0.0
+  },
+  "CAS": {
+   "F_nodes": 0.0
+  },
+  "CAS_ADD": {
+   "F_nodes": 0.0
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "status": "ok",
+ "method": "slpa",
+ "dataset": "tune2",
+ "net_id": "lfrw_n1000_mut0.3_muw0.3_on100_om2_seed1",
+ "rep": 3,
+ "data": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ },
+ "fixed": {
+  "n_communities": 37,
+  "dropped_single": 0,
+  "dropped_large": 0,
+  "kept": 37,
+  "sizes": [
+   50,
+   48,
+   44,
+   43,
+   42,
+   42,
+   42,
+   39,
+   38,
+   36,
+   36,
+   34,
+   34,
+   33,
+   33,
+   30,
+   30,
+   29,
+   28,
+   27,
+   26,
+   25,
+   25,
+   25,
+   25,
+   24,
+   21,
+   21,
+   20,
+   19,
+   18,
+   18,
+   17,
+   17,
+   17,
+   16,
+   16
+  ],
+  "inside": {
+   "n": 1088,
+   "rate": 0.04963235294117647
+  },
+  "outside": {
+   "n": 35912,
+   "rate": 0.043383827132991756
+  },
+  "bins": {
+   "2-4": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   },
+   "5-20": {
+    "sets": 9,
+    "pass": 0,
+    "pairs": 158,
+    "inside_hits": 10
+   },
+   ">20": {
+    "sets": 28,
+    "pass": 0,
+    "pairs": 930,
+    "inside_hits": 44
+   }
+  },
+  "nodes_with_adds": 0.025
+ }
+}

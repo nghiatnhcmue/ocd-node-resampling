@@ -1,0 +1,10 @@
+{
+ "kind": "net",
+ "dataset": "ego_tw",
+ "net_id": "tw_092",
+ "method": "oslom",
+ "status": "error",
+ "exit_code": 1,
+ "time_limit": 21600,
+ "seconds": 4.058607339859009
+}

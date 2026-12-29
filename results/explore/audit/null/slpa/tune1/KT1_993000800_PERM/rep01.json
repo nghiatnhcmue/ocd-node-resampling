@@ -1,0 +1,132 @@
+{
+ "status": "ok",
+ "method": "slpa",
+ "dataset": "tune1",
+ "net_id": "KT1_993000800_PERM",
+ "rep": 1,
+ "data": {
+  "n_communities": 2,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 1,
+  "sizes": [
+   452
+  ],
+  "inside": {
+   "n": 452,
+   "rate": 0.061946902654867256
+  },
+  "outside": {
+   "n": 548,
+   "rate": 0.0
+  },
+  "bins": {
+   "2-4": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   },
+   "5-20": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   },
+   ">20": {
+    "sets": 1,
+    "pass": 0,
+    "pairs": 452,
+    "inside_hits": 28
+   }
+  },
+  "nodes_with_adds": 0.0
+ },
+ "fixed": {
+  "n_communities": 51,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 50,
+  "sizes": [
+   123,
+   43,
+   40,
+   38,
+   35,
+   30,
+   29,
+   29,
+   28,
+   26,
+   26,
+   26,
+   24,
+   22,
+   22,
+   21,
+   20,
+   20,
+   19,
+   18,
+   17,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   9,
+   9,
+   9,
+   8,
+   7,
+   7,
+   7,
+   7,
+   5,
+   5,
+   4,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "inside": {
+   "n": 930,
+   "rate": 0.04838709677419355
+  },
+  "outside": {
+   "n": 49070,
+   "rate": 0.04428367638068066
+  },
+  "bins": {
+   "2-4": {
+    "sets": 6,
+    "pass": 0,
+    "pairs": 17,
+    "inside_hits": 0
+   },
+   "5-20": {
+    "sets": 28,
+    "pass": 0,
+    "pairs": 351,
+    "inside_hits": 20
+   },
+   ">20": {
+    "sets": 16,
+    "pass": 0,
+    "pairs": 562,
+    "inside_hits": 25
+   }
+  },
+  "nodes_with_adds": 0.03
+ }
+}

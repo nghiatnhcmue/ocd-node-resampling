@@ -1,0 +1,343 @@
+{
+ "status": "ok",
+ "kind": "pn0.5",
+ "dataset": "ego_tw",
+ "net_id": "tw_081",
+ "method": "oslom",
+ "n": 193,
+ "cover": [],
+ "ref": [],
+ "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+ "alpha": 0.02,
+ "kept": {
+  "raw": 0,
+  "ref": 0
+ },
+ "kept_folds": {
+  "raw": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ref": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 39,
+   "detect_seconds": 6.493647193012293,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.3585045710206032e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 5.359994247555733e-06
+   }
+  },
+  {
+   "fold": 1,
+   "nodes": 39,
+   "detect_seconds": 6.343255759042222,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.025900175794959e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.2859970815479755e-06
+   }
+  },
+  {
+   "fold": 2,
+   "nodes": 39,
+   "detect_seconds": 6.487651852017734,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.9094011299312115e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.928027581423521e-06
+   }
+  },
+  {
+   "fold": 3,
+   "nodes": 38,
+   "detect_seconds": 6.784634748997632,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.2854015696793795e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 4.108005668967962e-06
+   }
+  },
+  {
+   "fold": 4,
+   "nodes": 38,
+   "detect_seconds": 6.383401356986724,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "raw": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 2.4867011234164238e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 6.571994163095951e-06
+   }
+  }
+ ],
+ "fold_sizes": [
+  39,
+  39,
+  39,
+  38,
+  38
+ ],
+ "null_threshold_stored": false,
+ "tops": {
+  "raw": {
+   "C": [],
+   "FRAC_C": []
+  },
+  "ref": {
+   "C": []
+  }
+ },
+ "cells": {
+  "raw": [],
+  "ref": []
+ },
+ "thresholds": {
+  "E": 0.5,
+  "C": 0.5,
+  "Q05": 1.3010299956639813,
+  "LFM": 0.5,
+  "D": null,
+  "D_floor": 0.5,
+  "FRAC_D": null,
+  "PRAW_D": null,
+  "R_D": null,
+  "FRAC_C": 0.15
+ },
+ "adds": {
+  "E": [],
+  "C": [],
+  "Q05": [],
+  "LFM": [],
+  "D": [],
+  "D_floor": [],
+  "FRAC_D": [],
+  "PRAW_D": [],
+  "R_D": [],
+  "FRAC_C": []
+ },
+ "seconds": {
+  "detect": 6.912354727042839,
+  "layer": 0.0007272240472957492,
+  "folds": 32.93867921701167
+ },
+ "F": [
+  0,
+  2,
+  6,
+  9,
+  12,
+  14,
+  15,
+  16,
+  17,
+  19,
+  20,
+  21,
+  25,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  40,
+  46,
+  47,
+  50,
+  51,
+  53,
+  54,
+  55,
+  57,
+  58,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  79,
+  82,
+  85,
+  86,
+  88,
+  91,
+  93,
+  96,
+  100,
+  101,
+  107,
+  108,
+  109,
+  110,
+  111,
+  114,
+  115,
+  118,
+  120,
+  122,
+  123,
+  129,
+  133,
+  134,
+  137,
+  140,
+  141,
+  142,
+  146,
+  147,
+  149,
+  150,
+  151,
+  153,
+  154,
+  155,
+  157,
+  158,
+  161,
+  162,
+  164,
+  165,
+  166,
+  168,
+  169,
+  175,
+  177,
+  178,
+  181,
+  182,
+  183,
+  184,
+  186,
+  187,
+  188,
+  189,
+  190,
+  192
+ ],
+ "rates": {
+  "E": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "Q05": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "LFM": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D_floor": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "PRAW_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "R_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "OSLOM_R": {
+   "F_nodes": 0.0
+  },
+  "CAS": {
+   "F_nodes": 0.0
+  },
+  "CAS_ADD": {
+   "F_nodes": 0.0
+  }
+ }
+}

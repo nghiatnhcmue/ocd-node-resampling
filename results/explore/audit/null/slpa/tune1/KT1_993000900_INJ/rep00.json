@@ -1,0 +1,21 @@
+{
+ "status": "ok",
+ "method": "slpa",
+ "dataset": "tune1",
+ "net_id": "KT1_993000900_INJ",
+ "rep": 0,
+ "data": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ },
+ "fixed": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ }
+}

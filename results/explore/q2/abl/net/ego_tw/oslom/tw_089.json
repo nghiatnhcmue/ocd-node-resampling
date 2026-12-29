@@ -1,0 +1,435 @@
+{
+ "status": "ok",
+ "kind": "net",
+ "dataset": "ego_tw",
+ "net_id": "tw_089",
+ "method": "oslom",
+ "n": 170,
+ "cover_source": "E34",
+ "cover": [
+  [
+   0,
+   1,
+   4,
+   8,
+   10,
+   12,
+   13,
+   16,
+   17,
+   21,
+   22,
+   26,
+   28,
+   31,
+   33,
+   34,
+   36,
+   38,
+   41,
+   42,
+   47,
+   54,
+   56,
+   58,
+   60,
+   65,
+   66,
+   67,
+   72,
+   74,
+   75,
+   77,
+   78,
+   79,
+   80,
+   82,
+   84,
+   85,
+   88,
+   96,
+   97,
+   98,
+   99,
+   101,
+   102,
+   104,
+   107,
+   108,
+   109,
+   112,
+   113,
+   114,
+   119,
+   120,
+   122,
+   123,
+   124,
+   126,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   137,
+   140,
+   141,
+   143,
+   144,
+   145,
+   148,
+   149,
+   151,
+   152,
+   153,
+   154,
+   155,
+   157,
+   158,
+   159,
+   160,
+   161,
+   162,
+   163,
+   164,
+   166,
+   167,
+   169
+  ],
+  [
+   11,
+   20,
+   45,
+   115
+  ],
+  [
+   2,
+   3,
+   5,
+   6,
+   7,
+   9,
+   14,
+   15,
+   18,
+   19,
+   23,
+   24,
+   25,
+   27,
+   29,
+   30,
+   32,
+   35,
+   37,
+   39,
+   40,
+   43,
+   44,
+   46,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   55,
+   57,
+   59,
+   61,
+   62,
+   63,
+   64,
+   68,
+   69,
+   70,
+   71,
+   73,
+   76,
+   81,
+   83,
+   86,
+   87,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   100,
+   103,
+   105,
+   106,
+   110,
+   111,
+   116,
+   117,
+   118,
+   121,
+   125,
+   127,
+   135,
+   136,
+   138,
+   139,
+   142,
+   146,
+   147,
+   150,
+   156,
+   165,
+   168
+  ]
+ ],
+ "detector_error": null,
+ "alpha": 0.02,
+ "floor": 0.5,
+ "kept": 2,
+ "kept_folds": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 34,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 1,
+   "nodes": 34,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 2,
+   "nodes": 34,
+   "K": 0,
+   "kept": 0,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed"
+  },
+  {
+   "fold": 3,
+   "nodes": 34,
+   "K": 0,
+   "kept": 0,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed"
+  },
+  {
+   "fold": 4,
+   "nodes": 34,
+   "K": 0,
+   "kept": 0,
+   "detector_error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed"
+  }
+ ],
+ "thresholds": {
+  "NR": null,
+  "RAWP": null,
+  "NR_BH": null,
+  "NR_COMP": null,
+  "NR_JOINT": null,
+  "NR_JMEAN": null,
+  "NR_JUNW": null,
+  "FT13": 1.3010299956639813,
+  "FT05": 0.5,
+  "FN": 0.5
+ },
+ "adds": {
+  "NR": [],
+  "RAWP": [],
+  "NR_BH": [],
+  "NR_COMP": [],
+  "NR_JOINT": [],
+  "NR_JMEAN": [],
+  "NR_JUNW": [],
+  "FT13": [],
+  "FT05": [
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    52,
+    1
+   ],
+   [
+    70,
+    1
+   ],
+   [
+    102,
+    1
+   ],
+   [
+    165,
+    1
+   ],
+   [
+    168,
+    1
+   ]
+  ],
+  "FN": [
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    52,
+    1
+   ],
+   [
+    70,
+    1
+   ],
+   [
+    102,
+    1
+   ],
+   [
+    165,
+    1
+   ],
+   [
+    168,
+    1
+   ]
+  ]
+ },
+ "preservation": [
+  {
+   "onmi": 0.005751652148281862,
+   "f1": 0.5688885551467214,
+   "elig_base": 2,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": -0.002845759817871385,
+   "str_dev": -0.0019973358429132837,
+   "deg_absdev": 0.09271198054885087,
+   "str_absdev": 0.09307281825405757,
+   "onmi_truth_base": 0.05983663001875289,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  },
+  {
+   "onmi": 0.0,
+   "f1": 0.5606349206349206,
+   "elig_base": 2,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": -0.004688644688644827,
+   "str_dev": -0.003050955926051535,
+   "deg_absdev": 0.06942387222369308,
+   "str_absdev": 0.06929883329574921,
+   "onmi_truth_base": 0.0749950790284276,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  },
+  {
+   "onmi": null,
+   "f1": null,
+   "elig_base": 2,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": -0.0015569709837225387,
+   "str_dev": 0.0003330968594772443,
+   "deg_absdev": 0.07816159457629292,
+   "str_absdev": 0.07821758726677996,
+   "onmi_truth_base": 0.09011620085624297,
+   "onmi_truth_fold": null,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  },
+  {
+   "onmi": null,
+   "f1": null,
+   "elig_base": 2,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": 0.0008684324793746256,
+   "str_dev": 0.0023500742366397986,
+   "deg_absdev": 0.07184855004154567,
+   "str_absdev": 0.07248833277907908,
+   "onmi_truth_base": 0.030036674211792756,
+   "onmi_truth_fold": null,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  },
+  {
+   "onmi": null,
+   "f1": null,
+   "elig_base": 2,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": -0.0054860036573357585,
+   "str_dev": -0.0048280668553412065,
+   "deg_absdev": 0.06258168425588698,
+   "str_absdev": 0.06315788852424792,
+   "onmi_truth_base": 0.07184483893934679,
+   "onmi_truth_fold": null,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  }
+ ],
+ "seconds": {
+  "base": {
+   "ccm": 0.03243110910989344,
+   "panjer": 0.6072076349519193,
+   "em": 0.11836680897977203,
+   "bh": 0.0016318249981850386,
+   "joint": 0.1254830069374293
+  },
+  "folds": {
+   "redraw": 0.29592369380407035,
+   "detect": 20.449468566919677
+  },
+  "total": 22.849596465937793
+ },
+ "repro": {
+  "NR": {
+   "adds": true,
+   "threshold": true
+  },
+  "RAWP": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT13": {
+   "adds": true,
+   "threshold": true
+  },
+  "FN": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT05": {
+   "adds": true,
+   "threshold": true
+  }
+ }
+}

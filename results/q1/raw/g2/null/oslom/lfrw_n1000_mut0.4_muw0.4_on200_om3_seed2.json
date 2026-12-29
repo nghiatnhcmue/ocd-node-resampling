@@ -1,0 +1,395 @@
+{
+ "status": "ok",
+ "kind": "null",
+ "net_id": "lfrw_n1000_mut0.4_muw0.4_on200_om3_seed2",
+ "method": "oslom",
+ "full": [
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12228733499068767,
+    14.47552076401189,
+    0.0016817499417811632
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1517793150851503,
+    13.69243811396882,
+    3.0398019589483738e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13653351599350572,
+    13.342447194969282,
+    3.0276947654783726e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.23107356007676572,
+    14.099252619897015,
+    2.698204480111599e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.11129054403863847,
+    14.016750941984355,
+    3.054796252399683e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12099232105538249,
+    13.19129707000684,
+    2.9475893825292587e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1212193330284208,
+    14.177200241014361,
+    3.036798443645239e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1337149009341374,
+    13.863111029029824,
+    3.687001299113035e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12158709205687046,
+    13.693141717929393,
+    2.7431990019977093e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.14294672606047243,
+    13.578116789925843,
+    3.532704431563616e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1334342840127647,
+    13.740183377056383,
+    3.598793409764767e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.14156514802016318,
+    13.714717636001296,
+    3.573799040168524e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13868775602895766,
+    13.670288161956705,
+    2.805306576192379e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13198535796254873,
+    14.377563121030107,
+    2.992700319737196e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": null,
+   "seconds": [
+    0.13362576405052096,
+    14.993341021006927,
+    3.8242898881435394e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": null,
+   "seconds": [
+    0.14197056891862303,
+    14.960925591993146,
+    3.6419020034372807e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13507800898514688,
+    14.05213302001357,
+    3.057799767702818e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12886708392761648,
+    14.255290876026265,
+    2.908497117459774e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12176614708732814,
+    14.491742810001597,
+    2.9135961085557938e-05
+   ]
+  },
+  {
+   "size": 1000,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12313935102429241,
+    13.998387721017934,
+    2.8845039196312428e-05
+   ]
+  }
+ ],
+ "folds": [
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13000436895526946,
+    13.50806340307463,
+    7.235794328153133e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12836460897233337,
+    13.388312782975845,
+    5.881208926439285e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.14376879995688796,
+    13.818005803972483,
+    5.466397851705551e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1275409150402993,
+    14.045791600947268,
+    6.052502430975437e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12486239604186267,
+    13.341583790024742,
+    6.161700002849102e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13005895295646042,
+    13.44594867003616,
+    6.0274964198470116e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.14200917491689324,
+    13.522668182034977,
+    5.978299304842949e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.12900898698717356,
+    13.85758257098496,
+    6.065506022423506e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.14693411404732615,
+    13.896689852001145,
+    6.1027007177472115e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.14210665202699602,
+    13.849150034948252,
+    6.353098433464766e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1351585960946977,
+    13.54686346591916,
+    8.036301005631685e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.13877879502251744,
+    13.550706824986264,
+    5.658797454088926e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1273465509293601,
+    13.337765907985158,
+    7.573410402983427e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1331247369525954,
+    14.016370047000237,
+    6.582599598914385e-05
+   ]
+  },
+  {
+   "size": 200,
+   "kept": 0,
+   "tops": [],
+   "error": "ValueError: oslom_undir completed but no non-empty tp communities were parsed",
+   "seconds": [
+    0.1618672270560637,
+    13.878275493974797,
+    5.20490575581789e-05
+   ]
+  }
+ ]
+}

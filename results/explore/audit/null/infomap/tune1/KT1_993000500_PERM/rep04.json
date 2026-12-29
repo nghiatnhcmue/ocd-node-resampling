@@ -1,0 +1,105 @@
+{
+ "status": "ok",
+ "method": "infomap",
+ "dataset": "tune1",
+ "net_id": "KT1_993000500_PERM",
+ "rep": 4,
+ "data": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ },
+ "fixed": {
+  "n_communities": 54,
+  "dropped_single": 0,
+  "dropped_large": 0,
+  "kept": 54,
+  "sizes": [
+   32,
+   32,
+   29,
+   26,
+   26,
+   26,
+   25,
+   25,
+   24,
+   24,
+   23,
+   23,
+   22,
+   22,
+   22,
+   22,
+   21,
+   21,
+   21,
+   20,
+   20,
+   20,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   19,
+   16,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   15,
+   15,
+   14,
+   14,
+   14,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13,
+   12,
+   11,
+   11,
+   11,
+   11,
+   10
+  ],
+  "inside": {
+   "n": 1000,
+   "rate": 0.039
+  },
+  "outside": {
+   "n": 53000,
+   "rate": 0.04688679245283019
+  },
+  "bins": {
+   "2-4": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   },
+   "5-20": {
+    "sets": 35,
+    "pass": 0,
+    "pairs": 534,
+    "inside_hits": 22
+   },
+   ">20": {
+    "sets": 19,
+    "pass": 0,
+    "pairs": 466,
+    "inside_hits": 17
+   }
+  },
+  "nodes_with_adds": 0.024
+ }
+}

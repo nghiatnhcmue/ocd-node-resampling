@@ -1,0 +1,430 @@
+{
+ "status": "ok",
+ "kind": "pn0.5",
+ "dataset": "ego_tw",
+ "net_id": "tw_061",
+ "method": "slpa",
+ "n": 120,
+ "cover": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119
+  ]
+ ],
+ "ref": [],
+ "detector_error": null,
+ "alpha": 0.02,
+ "kept": {
+  "raw": 0,
+  "ref": 0
+ },
+ "kept_folds": {
+  "raw": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "ref": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 24,
+   "detect_seconds": 0.35286446003010496,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.6460038498044014e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 5.390029400587082e-06
+   }
+  },
+  {
+   "fold": 1,
+   "nodes": 24,
+   "detect_seconds": 0.34638062299927697,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.1290965378284454e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.43698775395751e-06
+   }
+  },
+  {
+   "fold": 2,
+   "nodes": 24,
+   "detect_seconds": 0.34028214000863954,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.2393011022359133e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 3.636989276856184e-06
+   }
+  },
+  {
+   "fold": 3,
+   "nodes": 24,
+   "detect_seconds": 0.3437802760163322,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.4968001525849104e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 5.340960342437029e-06
+   }
+  },
+  {
+   "fold": 4,
+   "nodes": 24,
+   "detect_seconds": 0.33757750899530947,
+   "detector_error": null,
+   "raw": {
+    "K": 1,
+    "kept": 0,
+    "layer_seconds": 2.4056003894656897e-05
+   },
+   "ref": {
+    "K": 0,
+    "kept": 0,
+    "layer_seconds": 4.108005668967962e-06
+   }
+  }
+ ],
+ "fold_sizes": [
+  24,
+  24,
+  24,
+  24,
+  24
+ ],
+ "null_threshold_stored": false,
+ "tops": {
+  "raw": {
+   "C": [],
+   "FRAC_C": []
+  },
+  "ref": {
+   "C": []
+  }
+ },
+ "cells": {
+  "raw": [],
+  "ref": []
+ },
+ "thresholds": {
+  "E": 0.5,
+  "C": 0.5,
+  "Q05": 1.3010299956639813,
+  "LFM": 0.5,
+  "D": null,
+  "D_floor": 0.5,
+  "FRAC_D": null,
+  "PRAW_D": null,
+  "R_D": null,
+  "FRAC_C": 0.15
+ },
+ "adds": {
+  "E": [],
+  "C": [],
+  "Q05": [],
+  "LFM": [],
+  "D": [],
+  "D_floor": [],
+  "FRAC_D": [],
+  "PRAW_D": [],
+  "R_D": [],
+  "FRAC_C": []
+ },
+ "seconds": {
+  "detect": 0.9971268660156056,
+  "layer": 0.0010398279991932213,
+  "folds": 2.0263919399585575
+ },
+ "F": [
+  1,
+  11,
+  12,
+  14,
+  15,
+  20,
+  23,
+  25,
+  28,
+  30,
+  32,
+  33,
+  35,
+  36,
+  40,
+  41,
+  43,
+  45,
+  46,
+  48,
+  51,
+  52,
+  53,
+  54,
+  55,
+  57,
+  60,
+  62,
+  64,
+  65,
+  69,
+  70,
+  71,
+  72,
+  73,
+  75,
+  77,
+  78,
+  82,
+  83,
+  85,
+  88,
+  90,
+  93,
+  94,
+  95,
+  96,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  112,
+  114,
+  115,
+  117,
+  118
+ ],
+ "rates": {
+  "E": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "Q05": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "LFM": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "D_floor": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "PRAW_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "R_D": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "FRAC_C": {
+   "F_nodes": 0.0,
+   "F_added": 0,
+   "out_added": 0,
+   "out_graded": 0,
+   "out_false": 0
+  },
+  "OSLOM_R": {
+   "F_nodes": 0.0
+  },
+  "CAS": {
+   "F_nodes": 0.0
+  },
+  "CAS_ADD": {
+   "F_nodes": 0.0
+  }
+ }
+}

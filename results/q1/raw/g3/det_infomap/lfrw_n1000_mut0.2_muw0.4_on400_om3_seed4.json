@@ -1,0 +1,6177 @@
+{
+ "status": "ok",
+ "base": "infomap",
+ "net_id": "lfrw_n1000_mut0.2_muw0.4_on400_om3_seed4",
+ "pool": 135,
+ "seconds": 39.84329511784017,
+ "cases": [
+  {
+   "mech": "uniform",
+   "rate": 0.1,
+   "seed": 0,
+   "n_hidden": 14,
+   "nodes": {
+    "unassigned": 14,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 9,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 8,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 9,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 5
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 6,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 6,
+      "overlap": 0,
+      "other": 655
+     },
+     "bonus": 91
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 10,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 14,
+      "overlap": 0,
+      "other": 1525
+     },
+     "bonus": 281
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 1
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 10,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 11,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 12,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     239,
+     127
+    ],
+    [
+     241,
+     101
+    ],
+    [
+     247,
+     125
+    ],
+    [
+     369,
+     94
+    ],
+    [
+     397,
+     47
+    ],
+    [
+     447,
+     10
+    ],
+    [
+     500,
+     9
+    ],
+    [
+     634,
+     28
+    ],
+    [
+     727,
+     36
+    ],
+    [
+     736,
+     6
+    ],
+    [
+     844,
+     62
+    ],
+    [
+     911,
+     57
+    ],
+    [
+     968,
+     0
+    ],
+    [
+     973,
+     10
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      736,
+      6
+     ],
+     [
+      844,
+      62
+     ],
+     [
+      911,
+      57
+     ],
+     [
+      968,
+      0
+     ],
+     [
+      973,
+      10
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      241,
+      101
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      844,
+      62
+     ],
+     [
+      911,
+      57
+     ],
+     [
+      968,
+      0
+     ],
+     [
+      973,
+      10
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.1,
+   "seed": 1,
+   "n_hidden": 14,
+   "nodes": {
+    "unassigned": 14,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 11,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 2
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 9,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 10,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 6
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 7,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 13,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 12,
+      "overlap": 0,
+      "other": 654
+     },
+     "bonus": 94
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 10,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 21,
+      "overlap": 0,
+      "other": 1523
+     },
+     "bonus": 291
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 2,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 12,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 13,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 12,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     23,
+     84
+    ],
+    [
+     97,
+     126
+    ],
+    [
+     109,
+     32
+    ],
+    [
+     231,
+     92
+    ],
+    [
+     241,
+     101
+    ],
+    [
+     305,
+     27
+    ],
+    [
+     308,
+     81
+    ],
+    [
+     318,
+     36
+    ],
+    [
+     369,
+     94
+    ],
+    [
+     519,
+     99
+    ],
+    [
+     529,
+     28
+    ],
+    [
+     614,
+     63
+    ],
+    [
+     759,
+     19
+    ],
+    [
+     996,
+     17
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      23,
+      84
+     ],
+     [
+      27,
+      144
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      231,
+      92
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      305,
+      27
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      318,
+      36
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      614,
+      63
+     ],
+     [
+      832,
+      53
+     ],
+     [
+      996,
+      17
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      23,
+      84
+     ],
+     [
+      231,
+      92
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      614,
+      63
+     ],
+     [
+      996,
+      17
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.1,
+   "seed": 2,
+   "n_hidden": 14,
+   "nodes": {
+    "unassigned": 14,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 3
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 9,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 11,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 7
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 5,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 5,
+      "overlap": 0,
+      "other": 657
+     },
+     "bonus": 91
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 8,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 9,
+      "overlap": 0,
+      "other": 1527
+     },
+     "bonus": 278
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 14,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 14,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 14,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     271,
+     38
+    ],
+    [
+     333,
+     105
+    ],
+    [
+     506,
+     57
+    ],
+    [
+     515,
+     109
+    ],
+    [
+     560,
+     90
+    ],
+    [
+     663,
+     67
+    ],
+    [
+     666,
+     53
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     712,
+     46
+    ],
+    [
+     776,
+     56
+    ],
+    [
+     872,
+     14
+    ],
+    [
+     881,
+     52
+    ],
+    [
+     883,
+     2
+    ],
+    [
+     968,
+     0
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      515,
+      109
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      663,
+      67
+     ],
+     [
+      666,
+      53
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      712,
+      7
+     ],
+     [
+      712,
+      46
+     ],
+     [
+      776,
+      56
+     ],
+     [
+      881,
+      52
+     ],
+     [
+      883,
+      2
+     ],
+     [
+      968,
+      0
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      333,
+      105
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      515,
+      109
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      663,
+      67
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      776,
+      56
+     ],
+     [
+      881,
+      52
+     ],
+     [
+      968,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.2,
+   "seed": 0,
+   "n_hidden": 27,
+   "nodes": {
+    "unassigned": 27,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 21,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 20,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 7
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 15,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 26,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 22,
+      "overlap": 0,
+      "other": 692
+     },
+     "bonus": 97
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 18,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 31,
+      "overlap": 0,
+      "other": 1517
+     },
+     "bonus": 275
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 25,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 2,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 24,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 25,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 25,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     39,
+     73
+    ],
+    [
+     42,
+     25
+    ],
+    [
+     60,
+     119
+    ],
+    [
+     109,
+     32
+    ],
+    [
+     231,
+     92
+    ],
+    [
+     279,
+     7
+    ],
+    [
+     316,
+     23
+    ],
+    [
+     318,
+     36
+    ],
+    [
+     369,
+     94
+    ],
+    [
+     428,
+     1
+    ],
+    [
+     431,
+     51
+    ],
+    [
+     438,
+     29
+    ],
+    [
+     459,
+     96
+    ],
+    [
+     506,
+     57
+    ],
+    [
+     529,
+     28
+    ],
+    [
+     587,
+     77
+    ],
+    [
+     656,
+     113
+    ],
+    [
+     721,
+     47
+    ],
+    [
+     727,
+     36
+    ],
+    [
+     736,
+     6
+    ],
+    [
+     776,
+     56
+    ],
+    [
+     867,
+     15
+    ],
+    [
+     870,
+     0
+    ],
+    [
+     872,
+     14
+    ],
+    [
+     881,
+     52
+    ],
+    [
+     916,
+     5
+    ],
+    [
+     953,
+     0
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      231,
+      92
+     ],
+     [
+      279,
+      7
+     ],
+     [
+      316,
+      23
+     ],
+     [
+      318,
+      36
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      438,
+      29
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      587,
+      77
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      736,
+      6
+     ],
+     [
+      776,
+      56
+     ],
+     [
+      867,
+      15
+     ],
+     [
+      870,
+      0
+     ],
+     [
+      881,
+      52
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      953,
+      0
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      39,
+      73
+     ],
+     [
+      231,
+      92
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      587,
+      77
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      776,
+      56
+     ],
+     [
+      867,
+      15
+     ],
+     [
+      881,
+      52
+     ],
+     [
+      916,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.2,
+   "seed": 1,
+   "n_hidden": 27,
+   "nodes": {
+    "unassigned": 27,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 19,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 2
+     },
+     "bonus": 3
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 13,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 17,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 6
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 13,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 23,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 18,
+      "overlap": 0,
+      "other": 682
+     },
+     "bonus": 94
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 19,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 34,
+      "overlap": 0,
+      "other": 1506
+     },
+     "bonus": 269
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 22,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 4,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 1
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 21,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 21,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 22,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     42,
+     25
+    ],
+    [
+     109,
+     32
+    ],
+    [
+     145,
+     132
+    ],
+    [
+     189,
+     66
+    ],
+    [
+     206,
+     15
+    ],
+    [
+     235,
+     33
+    ],
+    [
+     239,
+     127
+    ],
+    [
+     248,
+     111
+    ],
+    [
+     269,
+     128
+    ],
+    [
+     270,
+     68
+    ],
+    [
+     305,
+     27
+    ],
+    [
+     316,
+     23
+    ],
+    [
+     330,
+     43
+    ],
+    [
+     409,
+     140
+    ],
+    [
+     459,
+     96
+    ],
+    [
+     519,
+     99
+    ],
+    [
+     527,
+     60
+    ],
+    [
+     560,
+     90
+    ],
+    [
+     672,
+     13
+    ],
+    [
+     721,
+     47
+    ],
+    [
+     724,
+     15
+    ],
+    [
+     748,
+     40
+    ],
+    [
+     844,
+     62
+    ],
+    [
+     867,
+     15
+    ],
+    [
+     916,
+     5
+    ],
+    [
+     956,
+     2
+    ],
+    [
+     968,
+     0
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      170,
+      64
+     ],
+     [
+      189,
+      66
+     ],
+     [
+      206,
+      15
+     ],
+     [
+      235,
+      33
+     ],
+     [
+      248,
+      111
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      305,
+      27
+     ],
+     [
+      316,
+      23
+     ],
+     [
+      330,
+      43
+     ],
+     [
+      338,
+      104
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      527,
+      60
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      724,
+      15
+     ],
+     [
+      844,
+      62
+     ],
+     [
+      867,
+      15
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      956,
+      2
+     ],
+     [
+      968,
+      0
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      248,
+      111
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      527,
+      60
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      724,
+      15
+     ],
+     [
+      844,
+      62
+     ],
+     [
+      867,
+      15
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      956,
+      2
+     ],
+     [
+      968,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.2,
+   "seed": 2,
+   "n_hidden": 27,
+   "nodes": {
+    "unassigned": 27,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 17,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 15,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 5
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 10,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 24,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 18,
+      "overlap": 0,
+      "other": 625
+     },
+     "bonus": 93
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 31,
+      "overlap": 0,
+      "other": 1514
+     },
+     "bonus": 280
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 23,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 3,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 1
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 22,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 21,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 23,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     39,
+     73
+    ],
+    [
+     109,
+     32
+    ],
+    [
+     110,
+     130
+    ],
+    [
+     126,
+     50
+    ],
+    [
+     150,
+     6
+    ],
+    [
+     197,
+     7
+    ],
+    [
+     239,
+     127
+    ],
+    [
+     295,
+     49
+    ],
+    [
+     297,
+     138
+    ],
+    [
+     318,
+     36
+    ],
+    [
+     330,
+     43
+    ],
+    [
+     374,
+     30
+    ],
+    [
+     397,
+     47
+    ],
+    [
+     400,
+     15
+    ],
+    [
+     418,
+     76
+    ],
+    [
+     431,
+     51
+    ],
+    [
+     527,
+     60
+    ],
+    [
+     541,
+     31
+    ],
+    [
+     560,
+     90
+    ],
+    [
+     585,
+     82
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     759,
+     19
+    ],
+    [
+     774,
+     77
+    ],
+    [
+     827,
+     4
+    ],
+    [
+     856,
+     39
+    ],
+    [
+     925,
+     4
+    ],
+    [
+     953,
+     0
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      126,
+      50
+     ],
+     [
+      295,
+      49
+     ],
+     [
+      318,
+      36
+     ],
+     [
+      330,
+      43
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      418,
+      76
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      527,
+      60
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      925,
+      4
+     ],
+     [
+      953,
+      0
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      39,
+      73
+     ],
+     [
+      126,
+      50
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      418,
+      76
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      527,
+      60
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      856,
+      39
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.3,
+   "seed": 0,
+   "n_hidden": 40,
+   "nodes": {
+    "unassigned": 40,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 2
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 21,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 28,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 5
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 12,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 37,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 28,
+      "overlap": 0,
+      "other": 703
+     },
+     "bonus": 79
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 21,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 28,
+      "overlap": 0,
+      "other": 1512
+     },
+     "bonus": 269
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 35,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 4,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 1
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 35,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 34,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 35,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     23,
+     84
+    ],
+    [
+     39,
+     73
+    ],
+    [
+     197,
+     7
+    ],
+    [
+     206,
+     15
+    ],
+    [
+     239,
+     127
+    ],
+    [
+     245,
+     38
+    ],
+    [
+     269,
+     128
+    ],
+    [
+     295,
+     49
+    ],
+    [
+     333,
+     105
+    ],
+    [
+     347,
+     144
+    ],
+    [
+     357,
+     106
+    ],
+    [
+     369,
+     94
+    ],
+    [
+     417,
+     76
+    ],
+    [
+     422,
+     31
+    ],
+    [
+     447,
+     10
+    ],
+    [
+     455,
+     93
+    ],
+    [
+     458,
+     89
+    ],
+    [
+     496,
+     24
+    ],
+    [
+     500,
+     9
+    ],
+    [
+     503,
+     85
+    ],
+    [
+     519,
+     99
+    ],
+    [
+     529,
+     28
+    ],
+    [
+     585,
+     82
+    ],
+    [
+     634,
+     28
+    ],
+    [
+     648,
+     44
+    ],
+    [
+     656,
+     113
+    ],
+    [
+     662,
+     80
+    ],
+    [
+     673,
+     7
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     721,
+     47
+    ],
+    [
+     724,
+     15
+    ],
+    [
+     749,
+     74
+    ],
+    [
+     774,
+     77
+    ],
+    [
+     775,
+     80
+    ],
+    [
+     827,
+     4
+    ],
+    [
+     856,
+     39
+    ],
+    [
+     872,
+     14
+    ],
+    [
+     938,
+     42
+    ],
+    [
+     960,
+     34
+    ],
+    [
+     987,
+     32
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      23,
+      84
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      206,
+      15
+     ],
+     [
+      245,
+      38
+     ],
+     [
+      295,
+      49
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      357,
+      106
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      405,
+      54
+     ],
+     [
+      455,
+      93
+     ],
+     [
+      458,
+      89
+     ],
+     [
+      477,
+      32
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      503,
+      85
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      662,
+      80
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      724,
+      15
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      938,
+      42
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      987,
+      32
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      23,
+      84
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      357,
+      106
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      458,
+      89
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      662,
+      80
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      724,
+      15
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      987,
+      32
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.3,
+   "seed": 1,
+   "n_hidden": 40,
+   "nodes": {
+    "unassigned": 40,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 28,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 16,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 27,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 0,
+      "other": 5
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 17,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 37,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 29,
+      "overlap": 0,
+      "other": 704
+     },
+     "bonus": 96
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 25,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 42,
+      "overlap": 0,
+      "other": 1517
+     },
+     "bonus": 276
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 34,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 6,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 34,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 34,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 34,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     23,
+     84
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     92,
+     37
+    ],
+    [
+     97,
+     126
+    ],
+    [
+     109,
+     32
+    ],
+    [
+     175,
+     54
+    ],
+    [
+     206,
+     15
+    ],
+    [
+     235,
+     33
+    ],
+    [
+     270,
+     68
+    ],
+    [
+     295,
+     49
+    ],
+    [
+     297,
+     138
+    ],
+    [
+     305,
+     27
+    ],
+    [
+     330,
+     43
+    ],
+    [
+     347,
+     144
+    ],
+    [
+     397,
+     47
+    ],
+    [
+     417,
+     76
+    ],
+    [
+     423,
+     45
+    ],
+    [
+     443,
+     71
+    ],
+    [
+     455,
+     93
+    ],
+    [
+     500,
+     9
+    ],
+    [
+     503,
+     85
+    ],
+    [
+     504,
+     6
+    ],
+    [
+     519,
+     99
+    ],
+    [
+     560,
+     90
+    ],
+    [
+     585,
+     82
+    ],
+    [
+     630,
+     35
+    ],
+    [
+     648,
+     44
+    ],
+    [
+     662,
+     80
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     699,
+     15
+    ],
+    [
+     727,
+     36
+    ],
+    [
+     753,
+     41
+    ],
+    [
+     762,
+     69
+    ],
+    [
+     775,
+     80
+    ],
+    [
+     870,
+     0
+    ],
+    [
+     900,
+     9
+    ],
+    [
+     925,
+     4
+    ],
+    [
+     953,
+     0
+    ],
+    [
+     960,
+     34
+    ],
+    [
+     968,
+     0
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      23,
+      84
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      175,
+      54
+     ],
+     [
+      206,
+      15
+     ],
+     [
+      235,
+      33
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      295,
+      49
+     ],
+     [
+      305,
+      27
+     ],
+     [
+      330,
+      43
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      423,
+      45
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      455,
+      93
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      503,
+      85
+     ],
+     [
+      504,
+      6
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      630,
+      35
+     ],
+     [
+      662,
+      80
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      753,
+      41
+     ],
+     [
+      762,
+      69
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      900,
+      9
+     ],
+     [
+      925,
+      4
+     ],
+     [
+      953,
+      0
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      968,
+      0
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      23,
+      84
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      423,
+      45
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      560,
+      90
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      662,
+      80
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      753,
+      41
+     ],
+     [
+      762,
+      69
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      900,
+      9
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      968,
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.3,
+   "seed": 2,
+   "n_hidden": 40,
+   "nodes": {
+    "unassigned": 40,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 29,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 0,
+      "other": 2
+     },
+     "bonus": 2
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 20,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 28,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 8
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 14,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 38,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 27,
+      "overlap": 0,
+      "other": 688
+     },
+     "bonus": 95
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 24,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 58,
+      "overlap": 0,
+      "other": 1497
+     },
+     "bonus": 272
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 40,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 36,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 3,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 1
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 35,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 34,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 36,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     21,
+     8
+    ],
+    [
+     39,
+     73
+    ],
+    [
+     42,
+     25
+    ],
+    [
+     60,
+     119
+    ],
+    [
+     77,
+     83
+    ],
+    [
+     145,
+     132
+    ],
+    [
+     150,
+     6
+    ],
+    [
+     175,
+     54
+    ],
+    [
+     189,
+     66
+    ],
+    [
+     197,
+     7
+    ],
+    [
+     231,
+     92
+    ],
+    [
+     308,
+     81
+    ],
+    [
+     318,
+     36
+    ],
+    [
+     327,
+     40
+    ],
+    [
+     369,
+     94
+    ],
+    [
+     418,
+     76
+    ],
+    [
+     431,
+     51
+    ],
+    [
+     459,
+     96
+    ],
+    [
+     496,
+     24
+    ],
+    [
+     500,
+     9
+    ],
+    [
+     541,
+     31
+    ],
+    [
+     585,
+     82
+    ],
+    [
+     630,
+     35
+    ],
+    [
+     634,
+     28
+    ],
+    [
+     656,
+     113
+    ],
+    [
+     672,
+     13
+    ],
+    [
+     673,
+     7
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     731,
+     21
+    ],
+    [
+     732,
+     53
+    ],
+    [
+     749,
+     74
+    ],
+    [
+     774,
+     77
+    ],
+    [
+     775,
+     80
+    ],
+    [
+     840,
+     68
+    ],
+    [
+     867,
+     15
+    ],
+    [
+     870,
+     0
+    ],
+    [
+     883,
+     2
+    ],
+    [
+     925,
+     4
+    ],
+    [
+     968,
+     0
+    ],
+    [
+     996,
+     17
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      77,
+      83
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      175,
+      54
+     ],
+     [
+      189,
+      66
+     ],
+     [
+      231,
+      92
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      318,
+      36
+     ],
+     [
+      327,
+      40
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      418,
+      76
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      630,
+      35
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      732,
+      26
+     ],
+     [
+      732,
+      53
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      832,
+      53
+     ],
+     [
+      840,
+      68
+     ],
+     [
+      867,
+      15
+     ],
+     [
+      870,
+      0
+     ],
+     [
+      883,
+      2
+     ],
+     [
+      925,
+      4
+     ],
+     [
+      968,
+      0
+     ],
+     [
+      996,
+      17
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      39,
+      73
+     ],
+     [
+      77,
+      83
+     ],
+     [
+      231,
+      92
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      369,
+      94
+     ],
+     [
+      418,
+      76
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      840,
+      68
+     ],
+     [
+      867,
+      15
+     ],
+     [
+      968,
+      0
+     ],
+     [
+      996,
+      17
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.5,
+   "seed": 0,
+   "n_hidden": 68,
+   "nodes": {
+    "unassigned": 68,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 46,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 3
+     },
+     "bonus": 3
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 35,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 46,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 7
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 33,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 62,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 52,
+      "overlap": 0,
+      "other": 816
+     },
+     "bonus": 92
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 43,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 79,
+      "overlap": 0,
+      "other": 1492
+     },
+     "bonus": 251
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 60,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 6,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 2
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 59,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 58,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 60,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     21,
+     8
+    ],
+    [
+     29,
+     29
+    ],
+    [
+     39,
+     73
+    ],
+    [
+     42,
+     25
+    ],
+    [
+     77,
+     83
+    ],
+    [
+     92,
+     37
+    ],
+    [
+     97,
+     126
+    ],
+    [
+     108,
+     129
+    ],
+    [
+     175,
+     54
+    ],
+    [
+     189,
+     66
+    ],
+    [
+     197,
+     7
+    ],
+    [
+     239,
+     127
+    ],
+    [
+     241,
+     101
+    ],
+    [
+     245,
+     38
+    ],
+    [
+     249,
+     5
+    ],
+    [
+     270,
+     68
+    ],
+    [
+     297,
+     138
+    ],
+    [
+     300,
+     124
+    ],
+    [
+     308,
+     81
+    ],
+    [
+     316,
+     23
+    ],
+    [
+     318,
+     36
+    ],
+    [
+     333,
+     105
+    ],
+    [
+     357,
+     106
+    ],
+    [
+     374,
+     30
+    ],
+    [
+     397,
+     47
+    ],
+    [
+     409,
+     140
+    ],
+    [
+     417,
+     76
+    ],
+    [
+     418,
+     76
+    ],
+    [
+     422,
+     31
+    ],
+    [
+     428,
+     1
+    ],
+    [
+     431,
+     51
+    ],
+    [
+     438,
+     29
+    ],
+    [
+     443,
+     71
+    ],
+    [
+     451,
+     55
+    ],
+    [
+     459,
+     96
+    ],
+    [
+     500,
+     9
+    ],
+    [
+     506,
+     57
+    ],
+    [
+     527,
+     60
+    ],
+    [
+     529,
+     28
+    ],
+    [
+     541,
+     31
+    ],
+    [
+     585,
+     82
+    ],
+    [
+     587,
+     77
+    ],
+    [
+     607,
+     81
+    ],
+    [
+     613,
+     41
+    ],
+    [
+     634,
+     28
+    ],
+    [
+     648,
+     44
+    ],
+    [
+     656,
+     113
+    ],
+    [
+     662,
+     80
+    ],
+    [
+     663,
+     67
+    ],
+    [
+     666,
+     53
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     727,
+     36
+    ],
+    [
+     731,
+     21
+    ],
+    [
+     738,
+     2
+    ],
+    [
+     753,
+     41
+    ],
+    [
+     759,
+     19
+    ],
+    [
+     762,
+     69
+    ],
+    [
+     827,
+     4
+    ],
+    [
+     872,
+     14
+    ],
+    [
+     911,
+     57
+    ],
+    [
+     925,
+     4
+    ],
+    [
+     938,
+     42
+    ],
+    [
+     951,
+     11
+    ],
+    [
+     953,
+     0
+    ],
+    [
+     960,
+     34
+    ],
+    [
+     968,
+     0
+    ],
+    [
+     973,
+     10
+    ],
+    [
+     987,
+     32
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      27,
+      144
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      77,
+      83
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      170,
+      64
+     ],
+     [
+      175,
+      54
+     ],
+     [
+      189,
+      66
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      245,
+      38
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      316,
+      23
+     ],
+     [
+      318,
+      36
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      338,
+      104
+     ],
+     [
+      357,
+      106
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      417,
+      76
+     ],
+     [
+      418,
+      76
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      438,
+      29
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      451,
+      55
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      477,
+      32
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      527,
+      60
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      587,
+      77
+     ],
+     [
+      607,
+      81
+     ],
+     [
+      613,
+      41
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      662,
+      80
+     ],
+     [
+      663,
+      67
+     ],
+     [
+      666,
+      53
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      738,
+      2
+     ],
+     [
+      753,
+      41
+     ],
+     [
+      762,
+      69
+     ],
+     [
+      911,
+      57
+     ],
+     [
+      925,
+      4
+     ],
+     [
+      938,
+      42
+     ],
+     [
+      951,
+      11
+     ],
+     [
+      953,
+      0
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      968,
+      0
+     ],
+     [
+      973,
+      10
+     ],
+     [
+      987,
+      32
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      39,
+      73
+     ],
+     [
+      77,
+      83
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      357,
+      106
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      418,
+      76
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      451,
+      55
+     ],
+     [
+      459,
+      96
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      527,
+      60
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      587,
+      77
+     ],
+     [
+      607,
+      81
+     ],
+     [
+      613,
+      41
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      663,
+      67
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      738,
+      2
+     ],
+     [
+      753,
+      41
+     ],
+     [
+      762,
+      69
+     ],
+     [
+      911,
+      57
+     ],
+     [
+      951,
+      11
+     ],
+     [
+      953,
+      0
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      968,
+      0
+     ],
+     [
+      973,
+      10
+     ],
+     [
+      987,
+      32
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.5,
+   "seed": 1,
+   "n_hidden": 68,
+   "nodes": {
+    "unassigned": 68,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 50,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 3
+     },
+     "bonus": 4
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 33,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 48,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 0,
+      "other": 6
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 29,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 61,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 63,
+      "overlap": 0,
+      "other": 792
+     },
+     "bonus": 92
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 44,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 88,
+      "overlap": 0,
+      "other": 1425
+     },
+     "bonus": 253
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 60,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 7,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 1
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 60,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 60,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 60,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     21,
+     8
+    ],
+    [
+     23,
+     84
+    ],
+    [
+     39,
+     73
+    ],
+    [
+     60,
+     119
+    ],
+    [
+     110,
+     130
+    ],
+    [
+     140,
+     24
+    ],
+    [
+     145,
+     132
+    ],
+    [
+     150,
+     6
+    ],
+    [
+     175,
+     54
+    ],
+    [
+     189,
+     66
+    ],
+    [
+     215,
+     51
+    ],
+    [
+     239,
+     127
+    ],
+    [
+     241,
+     101
+    ],
+    [
+     245,
+     38
+    ],
+    [
+     247,
+     125
+    ],
+    [
+     248,
+     111
+    ],
+    [
+     255,
+     34
+    ],
+    [
+     270,
+     68
+    ],
+    [
+     295,
+     49
+    ],
+    [
+     297,
+     138
+    ],
+    [
+     300,
+     124
+    ],
+    [
+     308,
+     81
+    ],
+    [
+     316,
+     23
+    ],
+    [
+     327,
+     40
+    ],
+    [
+     333,
+     105
+    ],
+    [
+     397,
+     47
+    ],
+    [
+     428,
+     1
+    ],
+    [
+     431,
+     51
+    ],
+    [
+     438,
+     29
+    ],
+    [
+     443,
+     71
+    ],
+    [
+     451,
+     55
+    ],
+    [
+     455,
+     93
+    ],
+    [
+     504,
+     6
+    ],
+    [
+     529,
+     28
+    ],
+    [
+     585,
+     82
+    ],
+    [
+     587,
+     77
+    ],
+    [
+     607,
+     81
+    ],
+    [
+     614,
+     63
+    ],
+    [
+     630,
+     35
+    ],
+    [
+     634,
+     28
+    ],
+    [
+     656,
+     113
+    ],
+    [
+     662,
+     80
+    ],
+    [
+     663,
+     67
+    ],
+    [
+     666,
+     53
+    ],
+    [
+     673,
+     7
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     699,
+     15
+    ],
+    [
+     711,
+     38
+    ],
+    [
+     712,
+     46
+    ],
+    [
+     721,
+     47
+    ],
+    [
+     724,
+     15
+    ],
+    [
+     727,
+     36
+    ],
+    [
+     738,
+     2
+    ],
+    [
+     748,
+     40
+    ],
+    [
+     749,
+     74
+    ],
+    [
+     774,
+     77
+    ],
+    [
+     827,
+     4
+    ],
+    [
+     840,
+     68
+    ],
+    [
+     856,
+     39
+    ],
+    [
+     872,
+     14
+    ],
+    [
+     883,
+     2
+    ],
+    [
+     916,
+     5
+    ],
+    [
+     925,
+     4
+    ],
+    [
+     931,
+     14
+    ],
+    [
+     956,
+     2
+    ],
+    [
+     960,
+     34
+    ],
+    [
+     973,
+     10
+    ],
+    [
+     987,
+     32
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      23,
+      84
+     ],
+     [
+      27,
+      144
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      170,
+      64
+     ],
+     [
+      175,
+      54
+     ],
+     [
+      189,
+      66
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      245,
+      38
+     ],
+     [
+      248,
+      111
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      295,
+      49
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      316,
+      23
+     ],
+     [
+      327,
+      40
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      338,
+      104
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      438,
+      29
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      451,
+      55
+     ],
+     [
+      455,
+      93
+     ],
+     [
+      477,
+      32
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      504,
+      6
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      587,
+      77
+     ],
+     [
+      607,
+      81
+     ],
+     [
+      614,
+      63
+     ],
+     [
+      630,
+      35
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      662,
+      80
+     ],
+     [
+      663,
+      67
+     ],
+     [
+      666,
+      53
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      711,
+      38
+     ],
+     [
+      712,
+      7
+     ],
+     [
+      712,
+      46
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      724,
+      15
+     ],
+     [
+      738,
+      2
+     ],
+     [
+      748,
+      40
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      840,
+      68
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      883,
+      2
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      925,
+      4
+     ],
+     [
+      931,
+      14
+     ],
+     [
+      956,
+      2
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      973,
+      10
+     ],
+     [
+      987,
+      32
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      23,
+      84
+     ],
+     [
+      39,
+      73
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      248,
+      111
+     ],
+     [
+      270,
+      68
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      397,
+      47
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      451,
+      55
+     ],
+     [
+      529,
+      28
+     ],
+     [
+      585,
+      82
+     ],
+     [
+      587,
+      77
+     ],
+     [
+      607,
+      81
+     ],
+     [
+      614,
+      63
+     ],
+     [
+      634,
+      28
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      663,
+      67
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      721,
+      47
+     ],
+     [
+      724,
+      15
+     ],
+     [
+      738,
+      2
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      840,
+      68
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      931,
+      14
+     ],
+     [
+      956,
+      2
+     ],
+     [
+      960,
+      34
+     ],
+     [
+      973,
+      10
+     ],
+     [
+      987,
+      32
+     ]
+    ]
+   }
+  },
+  {
+   "mech": "uniform",
+   "rate": 0.5,
+   "seed": 2,
+   "n_hidden": 68,
+   "nodes": {
+    "unassigned": 68,
+    "overlap": 0
+   },
+   "thresholds": {
+    "NR": 0.5,
+    "FN": null,
+    "RAWP": 2.7501186540442313,
+    "FRAC": 0.32042782425471905
+   },
+   "grade": {
+    "NR": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 44,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 0,
+      "other": 3
+     },
+     "bonus": 4
+    },
+    "FN": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 0,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "FT": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 31,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    },
+    "RAWP": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 43,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 1,
+      "overlap": 0,
+      "other": 4
+     },
+     "bonus": 4
+    },
+    "FRAC": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 26,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 0,
+      "overlap": 0,
+      "other": 1
+     },
+     "bonus": 0
+    },
+    "LFM": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 60,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 56,
+      "overlap": 0,
+      "other": 814
+     },
+     "bonus": 101
+    },
+    "CAS": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 45,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 97,
+      "overlap": 0,
+      "other": 1427
+     },
+     "bonus": 257
+    },
+    "TOP1": {
+     "hidden": {
+      "unassigned": 68,
+      "overlap": 0
+     },
+     "tp": {
+      "unassigned": 59,
+      "overlap": 0
+     },
+     "fp": {
+      "unassigned": 9,
+      "overlap": 0,
+      "other": 0
+     },
+     "bonus": 0
+    }
+   },
+   "at_k": {
+    "C": {
+     "unassigned": 58,
+     "overlap": 0
+    },
+    "PRAW": {
+     "unassigned": 57,
+     "overlap": 0
+    },
+    "FRAC": {
+     "unassigned": 59,
+     "overlap": 0
+    }
+   },
+   "hidden": [
+    [
+     21,
+     8
+    ],
+    [
+     42,
+     25
+    ],
+    [
+     60,
+     119
+    ],
+    [
+     77,
+     83
+    ],
+    [
+     92,
+     37
+    ],
+    [
+     97,
+     126
+    ],
+    [
+     108,
+     129
+    ],
+    [
+     110,
+     130
+    ],
+    [
+     126,
+     50
+    ],
+    [
+     135,
+     33
+    ],
+    [
+     140,
+     24
+    ],
+    [
+     145,
+     132
+    ],
+    [
+     179,
+     18
+    ],
+    [
+     189,
+     66
+    ],
+    [
+     241,
+     101
+    ],
+    [
+     245,
+     38
+    ],
+    [
+     248,
+     111
+    ],
+    [
+     249,
+     5
+    ],
+    [
+     255,
+     34
+    ],
+    [
+     271,
+     38
+    ],
+    [
+     295,
+     49
+    ],
+    [
+     300,
+     124
+    ],
+    [
+     305,
+     27
+    ],
+    [
+     308,
+     81
+    ],
+    [
+     318,
+     36
+    ],
+    [
+     328,
+     104
+    ],
+    [
+     333,
+     105
+    ],
+    [
+     347,
+     144
+    ],
+    [
+     400,
+     15
+    ],
+    [
+     409,
+     140
+    ],
+    [
+     422,
+     31
+    ],
+    [
+     431,
+     51
+    ],
+    [
+     438,
+     29
+    ],
+    [
+     443,
+     71
+    ],
+    [
+     451,
+     55
+    ],
+    [
+     500,
+     9
+    ],
+    [
+     506,
+     57
+    ],
+    [
+     519,
+     99
+    ],
+    [
+     541,
+     31
+    ],
+    [
+     607,
+     81
+    ],
+    [
+     614,
+     63
+    ],
+    [
+     630,
+     35
+    ],
+    [
+     656,
+     113
+    ],
+    [
+     673,
+     7
+    ],
+    [
+     696,
+     55
+    ],
+    [
+     699,
+     15
+    ],
+    [
+     711,
+     38
+    ],
+    [
+     712,
+     46
+    ],
+    [
+     727,
+     36
+    ],
+    [
+     732,
+     53
+    ],
+    [
+     738,
+     2
+    ],
+    [
+     749,
+     74
+    ],
+    [
+     753,
+     41
+    ],
+    [
+     759,
+     19
+    ],
+    [
+     774,
+     77
+    ],
+    [
+     775,
+     80
+    ],
+    [
+     844,
+     62
+    ],
+    [
+     856,
+     39
+    ],
+    [
+     872,
+     14
+    ],
+    [
+     881,
+     52
+    ],
+    [
+     891,
+     45
+    ],
+    [
+     911,
+     57
+    ],
+    [
+     916,
+     5
+    ],
+    [
+     925,
+     4
+    ],
+    [
+     953,
+     0
+    ],
+    [
+     956,
+     2
+    ],
+    [
+     987,
+     32
+    ],
+    [
+     996,
+     17
+    ]
+   ],
+   "adds": {
+    "NR": [
+     [
+      77,
+      83
+     ],
+     [
+      78,
+      64
+     ],
+     [
+      126,
+      50
+     ],
+     [
+      170,
+      64
+     ],
+     [
+      189,
+      66
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      245,
+      38
+     ],
+     [
+      248,
+      111
+     ],
+     [
+      255,
+      34
+     ],
+     [
+      295,
+      49
+     ],
+     [
+      305,
+      27
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      318,
+      36
+     ],
+     [
+      328,
+      104
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      405,
+      54
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      438,
+      29
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      451,
+      55
+     ],
+     [
+      477,
+      32
+     ],
+     [
+      493,
+      64
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      607,
+      81
+     ],
+     [
+      614,
+      63
+     ],
+     [
+      630,
+      35
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      711,
+      38
+     ],
+     [
+      712,
+      7
+     ],
+     [
+      712,
+      46
+     ],
+     [
+      732,
+      26
+     ],
+     [
+      732,
+      53
+     ],
+     [
+      738,
+      2
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      753,
+      41
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      832,
+      53
+     ],
+     [
+      844,
+      62
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      881,
+      52
+     ],
+     [
+      891,
+      45
+     ],
+     [
+      911,
+      57
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      925,
+      4
+     ],
+     [
+      953,
+      0
+     ],
+     [
+      956,
+      2
+     ],
+     [
+      987,
+      32
+     ],
+     [
+      996,
+      17
+     ]
+    ],
+    "FN": [],
+    "FT": [
+     [
+      77,
+      83
+     ],
+     [
+      126,
+      50
+     ],
+     [
+      241,
+      101
+     ],
+     [
+      248,
+      111
+     ],
+     [
+      308,
+      81
+     ],
+     [
+      328,
+      104
+     ],
+     [
+      333,
+      105
+     ],
+     [
+      431,
+      51
+     ],
+     [
+      443,
+      71
+     ],
+     [
+      451,
+      55
+     ],
+     [
+      506,
+      57
+     ],
+     [
+      519,
+      99
+     ],
+     [
+      541,
+      31
+     ],
+     [
+      607,
+      81
+     ],
+     [
+      614,
+      63
+     ],
+     [
+      656,
+      113
+     ],
+     [
+      696,
+      55
+     ],
+     [
+      738,
+      2
+     ],
+     [
+      749,
+      74
+     ],
+     [
+      753,
+      41
+     ],
+     [
+      774,
+      77
+     ],
+     [
+      775,
+      80
+     ],
+     [
+      844,
+      62
+     ],
+     [
+      856,
+      39
+     ],
+     [
+      881,
+      52
+     ],
+     [
+      891,
+      45
+     ],
+     [
+      911,
+      57
+     ],
+     [
+      916,
+      5
+     ],
+     [
+      956,
+      2
+     ],
+     [
+      987,
+      32
+     ],
+     [
+      996,
+      17
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "created_utc": "2026-12-25T07:32:35+00:00",
+ "bo": "scale_n10000",
+ "chuong_trinh": "LFRbenchmarks/weighted_undirected (Lancichinetti & Fortunato)",
+ "nguon": "https://github.com/andrealancichinetti/LFRbenchmarks",
+ "binary_sha256": "7737a2ae433def0ef9539f42de94ff9d27c5263b8a8ffb8a18effc8b886da5f0",
+ "design": {
+  "k": 20,
+  "maxk": 50,
+  "beta": 1.5,
+  "t1": 2,
+  "t2": 1,
+  "minc": 15,
+  "maxc": 50,
+  "N": 10000,
+  "mu_t_mu_w": [
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "on_om": [
+   [
+    1000,
+    2
+   ]
+  ],
+  "replicates": [
+   2,
+   3
+  ],
+  "base_seed": 996600000
+ },
+ "networks": [
+  {
+   "stem": "lfrw_n10000_mut0.3_muw0.3_on1000_om2_seed2",
+   "ordinal": 1,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 1000,
+   "om": 2,
+   "replicate": 2,
+   "planned_seed": 996600102,
+   "seed": 996600102,
+   "attempt": 1,
+   "N": 10000,
+   "lenh": "-N 10000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 1000 -om 2",
+   "n_canh": 98303,
+   "n_cong_dong": 375,
+   "stdout_cuoi": "---------------------------------------------------------------\nnetwork of 10000 vertices and 98303 edges;\t average degree = 19.6606\n\naverage mixing parameter (topology): 0.299691 +/- 0.026729\np_in: 0.458661\tp_out: 0.000714354\n\naverage mixing parameter (weights): 0.300273 +/- 0.00183427\naverage weight of an internal link 4.83454 +/- 1.94097\naverage weight of an external link 4.84402 +/- 1.88154\n\n\n"
+  },
+  {
+   "stem": "lfrw_n10000_mut0.3_muw0.3_on1000_om2_seed3",
+   "ordinal": 2,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 1000,
+   "om": 2,
+   "replicate": 3,
+   "planned_seed": 996600203,
+   "seed": 996600203,
+   "attempt": 1,
+   "N": 10000,
+   "lenh": "-N 10000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 1000 -om 2",
+   "n_canh": 97654,
+   "n_cong_dong": 378,
+   "stdout_cuoi": "---------------------------------------------------------------\nnetwork of 10000 vertices and 97654 edges;\t average degree = 19.5308\n\naverage mixing parameter (topology): 0.299921 +/- 0.0266836\np_in: 0.461616\tp_out: 0.000709693\n\naverage mixing parameter (weights): 0.30027 +/- 0.00197816\naverage weight of an internal link 4.81622 +/- 1.92125\naverage weight of an external link 4.82273 +/- 1.87744\n\n\n"
+  }
+ ],
+ "generation_failures": []
+}

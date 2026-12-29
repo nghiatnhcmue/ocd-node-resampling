@@ -1,0 +1,101 @@
+{
+ "status": "ok",
+ "method": "slpa",
+ "dataset": "tune1",
+ "net_id": "KT1_993000800_PERM",
+ "rep": 4,
+ "data": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ },
+ "fixed": {
+  "n_communities": 51,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 50,
+  "sizes": [
+   123,
+   43,
+   40,
+   38,
+   35,
+   30,
+   29,
+   29,
+   28,
+   26,
+   26,
+   26,
+   24,
+   22,
+   22,
+   21,
+   20,
+   20,
+   19,
+   18,
+   17,
+   16,
+   16,
+   16,
+   16,
+   15,
+   15,
+   15,
+   13,
+   13,
+   13,
+   12,
+   12,
+   12,
+   9,
+   9,
+   9,
+   8,
+   7,
+   7,
+   7,
+   7,
+   5,
+   5,
+   4,
+   3,
+   3,
+   3,
+   2,
+   2
+  ],
+  "inside": {
+   "n": 930,
+   "rate": 0.04408602150537634
+  },
+  "outside": {
+   "n": 49070,
+   "rate": 0.04348889341756674
+  },
+  "bins": {
+   "2-4": {
+    "sets": 6,
+    "pass": 0,
+    "pairs": 17,
+    "inside_hits": 2
+   },
+   "5-20": {
+    "sets": 28,
+    "pass": 0,
+    "pairs": 351,
+    "inside_hits": 16
+   },
+   ">20": {
+    "sets": 16,
+    "pass": 0,
+    "pairs": 562,
+    "inside_hits": 23
+   }
+  },
+  "nodes_with_adds": 0.027
+ }
+}

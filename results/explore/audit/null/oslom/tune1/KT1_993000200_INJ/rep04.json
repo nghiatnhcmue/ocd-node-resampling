@@ -1,0 +1,103 @@
+{
+ "status": "ok",
+ "method": "oslom",
+ "dataset": "tune1",
+ "net_id": "KT1_993000200_INJ",
+ "rep": 4,
+ "data": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ },
+ "fixed": {
+  "n_communities": 52,
+  "dropped_single": 0,
+  "dropped_large": 0,
+  "kept": 52,
+  "sizes": [
+   25,
+   25,
+   14,
+   29,
+   38,
+   17,
+   19,
+   23,
+   22,
+   14,
+   14,
+   18,
+   27,
+   24,
+   34,
+   28,
+   39,
+   19,
+   38,
+   36,
+   23,
+   24,
+   39,
+   16,
+   27,
+   45,
+   21,
+   35,
+   23,
+   16,
+   33,
+   14,
+   32,
+   39,
+   32,
+   35,
+   13,
+   37,
+   32,
+   33,
+   25,
+   22,
+   15,
+   16,
+   14,
+   40,
+   36,
+   19,
+   31,
+   21,
+   25,
+   14
+  ],
+  "inside": {
+   "n": 1350,
+   "rate": 0.04814814814814815
+  },
+  "outside": {
+   "n": 50650,
+   "rate": 0.04481737413622902
+  },
+  "bins": {
+   "2-4": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   },
+   "5-20": {
+    "sets": 16,
+    "pass": 0,
+    "pairs": 252,
+    "inside_hits": 9
+   },
+   ">20": {
+    "sets": 36,
+    "pass": 0,
+    "pairs": 1098,
+    "inside_hits": 56
+   }
+  },
+  "nodes_with_adds": 0.016
+ }
+}

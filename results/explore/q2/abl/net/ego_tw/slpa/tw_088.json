@@ -1,0 +1,336 @@
+{
+ "status": "ok",
+ "kind": "net",
+ "dataset": "ego_tw",
+ "net_id": "tw_088",
+ "method": "slpa",
+ "n": 111,
+ "cover_source": "E34",
+ "cover": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110
+  ],
+  [
+   11,
+   63
+  ]
+ ],
+ "detector_error": null,
+ "alpha": 0.02,
+ "floor": 0.5,
+ "kept": 1,
+ "kept_folds": [
+  1,
+  0,
+  1,
+  0,
+  1
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 23,
+   "K": 2,
+   "kept": 1,
+   "detector_error": null
+  },
+  {
+   "fold": 1,
+   "nodes": 22,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 2,
+   "nodes": 22,
+   "K": 2,
+   "kept": 1,
+   "detector_error": null
+  },
+  {
+   "fold": 3,
+   "nodes": 22,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 4,
+   "nodes": 22,
+   "K": 2,
+   "kept": 1,
+   "detector_error": null
+  }
+ ],
+ "thresholds": {
+  "NR": 2.75202020727136,
+  "RAWP": 2.75202020727136,
+  "NR_BH": 2.75202020727136,
+  "NR_COMP": 2.75202020727136,
+  "NR_JOINT": 1.5285579523408777,
+  "NR_JMEAN": 2.1402890798061187,
+  "NR_JUNW": 1.5285579523408777,
+  "FT13": 1.3010299956639813,
+  "FT05": 0.5,
+  "FN": 0.5
+ },
+ "adds": {
+  "NR": [],
+  "RAWP": [],
+  "NR_BH": [],
+  "NR_COMP": [],
+  "NR_JOINT": [],
+  "NR_JMEAN": [],
+  "NR_JUNW": [],
+  "FT13": [
+   [
+    94,
+    1
+   ]
+  ],
+  "FT05": [
+   [
+    94,
+    1
+   ]
+  ],
+  "FN": [
+   [
+    94,
+    1
+   ]
+  ]
+ },
+ "preservation": [
+  {
+   "onmi": 1.0,
+   "f1": 1.0,
+   "elig_base": 1,
+   "elig_fold": 1,
+   "elig_ratio": 1.0,
+   "deg_dev": 0.0027515723270439274,
+   "str_dev": 0.005039721603773639,
+   "deg_absdev": 0.08400239613829989,
+   "str_absdev": 0.08576446585461389,
+   "onmi_truth_base": 0.0,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 1,
+   "cells": 1
+  },
+  {
+   "onmi": 0.0,
+   "f1": 0.9943502824858758,
+   "elig_base": 1,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": -0.0011787819253438192,
+   "str_dev": 0.0030842835673521307,
+   "deg_absdev": 0.07743180112811698,
+   "str_absdev": 0.0778340589680422,
+   "onmi_truth_base": 0.0,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  },
+  {
+   "onmi": 0.759330270336885,
+   "f1": 0.9971098265895953,
+   "elig_base": 1,
+   "elig_fold": 1,
+   "elig_ratio": 1.0,
+   "deg_dev": -0.01460415065334364,
+   "str_dev": -0.01024257692413788,
+   "deg_absdev": 0.09764805368227406,
+   "str_absdev": 0.09858604328822541,
+   "onmi_truth_base": 0.0,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 1,
+   "cells": 0
+  },
+  {
+   "onmi": 0.0,
+   "f1": 0.9943502824858758,
+   "elig_base": 1,
+   "elig_fold": 0,
+   "elig_ratio": 0.0,
+   "deg_dev": -0.00494861058241336,
+   "str_dev": -0.0033660995182307474,
+   "deg_absdev": 0.10901622726223513,
+   "str_absdev": 0.1079312508097133,
+   "onmi_truth_base": 0.0,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 0,
+   "cells": 0
+  },
+  {
+   "onmi": 1.0,
+   "f1": 1.0,
+   "elig_base": 1,
+   "elig_fold": 1,
+   "elig_ratio": 1.0,
+   "deg_dev": -0.007630522088353464,
+   "str_dev": -0.00575077564492843,
+   "deg_absdev": 0.09689944871843449,
+   "str_absdev": 0.09652736108356545,
+   "onmi_truth_base": 0.0,
+   "onmi_truth_fold": 0.0,
+   "spearman": null,
+   "matched": 1,
+   "cells": 1
+  }
+ ],
+ "seconds": {
+  "base": {
+   "ccm": 0.012359677930362523,
+   "panjer": 0.0034946990199387074,
+   "em": 0.005607289960607886,
+   "bh": 0.0012095411075279117,
+   "joint": 0.011162669048644602
+  },
+  "folds": {
+   "redraw": 0.20598791691008955,
+   "detect": 1.8888183740200475,
+   "ccm": 0.03722283593378961,
+   "panjer": 0.009826106135733426,
+   "em": 0.015943426988087595,
+   "bh": 0.003589309984818101,
+   "joint": 0.03053208696655929
+  },
+  "total": 3.4191355340881273
+ },
+ "repro": {
+  "NR": {
+   "adds": true,
+   "threshold": true
+  },
+  "RAWP": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT13": {
+   "adds": true,
+   "threshold": true
+  },
+  "FN": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT05": {
+   "adds": true,
+   "threshold": true
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "created_utc": "2026-12-04T14:11:59+00:00",
+ "bo": "fresh_n10000",
+ "chuong_trinh": "LFRbenchmarks/weighted_undirected (Lancichinetti & Fortunato)",
+ "nguon": "https://github.com/andrealancichinetti/LFRbenchmarks",
+ "binary_sha256": "c5318df878ca9d16292067baf1007e1173652e3fc785826cc0e54e4cacdaaabf",
+ "design": {
+  "k": 20,
+  "maxk": 50,
+  "beta": 1.5,
+  "t1": 2,
+  "t2": 1,
+  "minc": 15,
+  "maxc": 50,
+  "N": 10000,
+  "mu_t_mu_w": [
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "on_om": [
+   [
+    1000,
+    2
+   ]
+  ],
+  "replicates": [
+   1
+  ],
+  "base_seed": 996600000
+ },
+ "networks": [
+  {
+   "stem": "lfrw_n10000_mut0.3_muw0.3_on1000_om2_seed1",
+   "ordinal": 1,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 1000,
+   "om": 2,
+   "replicate": 1,
+   "planned_seed": 996600101,
+   "seed": 996600101,
+   "attempt": 1,
+   "N": 10000,
+   "lenh": "-N 10000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 1000 -om 2",
+   "n_canh": 98241,
+   "n_cong_dong": 378,
+   "stdout_cuoi": "---------------------------------------------------------------\nnetwork of 10000 vertices and 98241 edges;\t average degree = 19.6482\n\naverage mixing parameter (topology): 0.299613 +/- 0.0263798\np_in: 0.46495\tp_out: 0.000710429\n\naverage mixing parameter (weights): 0.300274 +/- 0.00190401\naverage weight of an internal link 4.83324 +/- 1.91376\naverage weight of an external link 4.84664 +/- 1.88525\n\n\n"
+  }
+ ],
+ "generation_failures": []
+}

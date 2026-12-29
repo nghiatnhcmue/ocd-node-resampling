@@ -1,0 +1,9 @@
+{
+ "method": "oslom",
+ "dataset": "tune1",
+ "net_id": "KT1_993000500_PERM",
+ "status": "error",
+ "exit_code": 1,
+ "time_limit": 7200,
+ "seconds": 53.278635025024414
+}

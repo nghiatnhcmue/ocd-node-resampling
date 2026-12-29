@@ -1,0 +1,144 @@
+{
+ "created_utc": "2026-12-04T14:11:52+00:00",
+ "bo": "fresh_n5000",
+ "chuong_trinh": "LFRbenchmarks/weighted_undirected (Lancichinetti & Fortunato)",
+ "nguon": "https://github.com/andrealancichinetti/LFRbenchmarks",
+ "binary_sha256": "c5318df878ca9d16292067baf1007e1173652e3fc785826cc0e54e4cacdaaabf",
+ "design": {
+  "k": 20,
+  "maxk": 50,
+  "beta": 1.5,
+  "t1": 2,
+  "t2": 1,
+  "minc": 15,
+  "maxc": 50,
+  "N": 5000,
+  "mu_t_mu_w": [
+   [
+    0.3,
+    0.3
+   ]
+  ],
+  "on_om": [
+   [
+    0,
+    null
+   ],
+   [
+    500,
+    2
+   ]
+  ],
+  "replicates": [
+   1,
+   2,
+   3
+  ],
+  "base_seed": 996500000
+ },
+ "networks": [
+  {
+   "stem": "lfrw_n5000_mut0.3_muw0.3_on0_omx_seed1",
+   "ordinal": 1,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 0,
+   "om": null,
+   "replicate": 1,
+   "planned_seed": 996500101,
+   "seed": 996500101,
+   "attempt": 1,
+   "N": 5000,
+   "lenh": "-N 5000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 0",
+   "n_canh": 48635,
+   "n_cong_dong": 170,
+   "stdout_cuoi": "------------------------------------------------------------------\nnetwork of 5000 vertices and 48635 edges;\t average degree = 19.454\n\naverage mixing parameter (topology): 0.299636 +/- 0.0260518\np_in: 0.492829\tp_out: 0.00111303\n\naverage mixing parameter (weights): 0.300302 +/- 0.00187731\naverage weight of an internal link 4.7959 +/- 1.91382\naverage weight of an external link 4.80781 +/- 1.84757\n\n\n"
+  },
+  {
+   "stem": "lfrw_n5000_mut0.3_muw0.3_on0_omx_seed2",
+   "ordinal": 2,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 0,
+   "om": null,
+   "replicate": 2,
+   "planned_seed": 996500202,
+   "seed": 996500202,
+   "attempt": 1,
+   "N": 5000,
+   "lenh": "-N 5000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 0",
+   "n_canh": 48324,
+   "n_cong_dong": 169,
+   "stdout_cuoi": "-----------------------------------------------------------------\nnetwork of 5000 vertices and 48324 edges;\t average degree = 19.3296\n\naverage mixing parameter (topology): 0.300534 +/- 0.0264931\np_in: 0.489562\tp_out: 0.00110781\n\naverage mixing parameter (weights): 0.30028 +/- 0.00207362\naverage weight of an internal link 4.79023 +/- 1.92285\naverage weight of an external link 4.78805 +/- 1.88361\n\n\n"
+  },
+  {
+   "stem": "lfrw_n5000_mut0.3_muw0.3_on0_omx_seed3",
+   "ordinal": 3,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 0,
+   "om": null,
+   "replicate": 3,
+   "planned_seed": 996500303,
+   "seed": 996500303,
+   "attempt": 1,
+   "N": 5000,
+   "lenh": "-N 5000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 0",
+   "n_canh": 48695,
+   "n_cong_dong": 170,
+   "stdout_cuoi": "-----------------------------------------------------------------\nnetwork of 5000 vertices and 48695 edges;\t average degree = 19.478\n\naverage mixing parameter (topology): 0.300039 +/- 0.0259971\np_in: 0.490856\tp_out: 0.00112178\n\naverage mixing parameter (weights): 0.300297 +/- 0.00185165\naverage weight of an internal link 4.79248 +/- 1.87797\naverage weight of an external link 4.79524 +/- 1.83892\n\n\n"
+  },
+  {
+   "stem": "lfrw_n5000_mut0.3_muw0.3_on500_om2_seed1",
+   "ordinal": 4,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 500,
+   "om": 2,
+   "replicate": 1,
+   "planned_seed": 996500401,
+   "seed": 996500401,
+   "attempt": 1,
+   "N": 5000,
+   "lenh": "-N 5000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 500 -om 2",
+   "n_canh": 48848,
+   "n_cong_dong": 181,
+   "stdout_cuoi": "-----------------------------------------------------------------\nnetwork of 5000 vertices and 48848 edges;\t average degree = 19.5392\n\naverage mixing parameter (topology): 0.300014 +/- 0.0262759\np_in: 0.441867\tp_out: 0.00139944\n\naverage mixing parameter (weights): 0.300291 +/- 0.00197566\naverage weight of an internal link 4.82727 +/- 1.9601\naverage weight of an external link 4.83387 +/- 1.90931\n\n\n"
+  },
+  {
+   "stem": "lfrw_n5000_mut0.3_muw0.3_on500_om2_seed2",
+   "ordinal": 5,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 500,
+   "om": 2,
+   "replicate": 2,
+   "planned_seed": 996500502,
+   "seed": 996500502,
+   "attempt": 1,
+   "N": 5000,
+   "lenh": "-N 5000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 500 -om 2",
+   "n_canh": 48915,
+   "n_cong_dong": 186,
+   "stdout_cuoi": "-------------------------------------------------------------------\nnetwork of 5000 vertices and 48915 edges;\t average degree = 19.566\n\naverage mixing parameter (topology): 0.300488 +/- 0.0261429\np_in: 0.455682\tp_out: 0.00142471\n\naverage mixing parameter (weights): 0.300287 +/- 0.00195478\naverage weight of an internal link 4.822 +/- 1.93583\naverage weight of an external link 4.81493 +/- 1.86769\n\n\n"
+  },
+  {
+   "stem": "lfrw_n5000_mut0.3_muw0.3_on500_om2_seed3",
+   "ordinal": 6,
+   "mu_t": 0.3,
+   "mu_w": 0.3,
+   "on": 500,
+   "om": 2,
+   "replicate": 3,
+   "planned_seed": 996500603,
+   "seed": 996500603,
+   "attempt": 1,
+   "N": 5000,
+   "lenh": "-N 5000 -k 20 -maxk 50 -mut 0.3 -muw 0.3 -beta 1.5 -t1 2 -t2 1 -minc 15 -maxc 50 -on 500 -om 2",
+   "n_canh": 48584,
+   "n_cong_dong": 183,
+   "stdout_cuoi": "-----------------------------------------------------------------\nnetwork of 5000 vertices and 48584 edges;\t average degree = 19.4336\n\naverage mixing parameter (topology): 0.301133 +/- 0.026866\np_in: 0.441524\tp_out: 0.00142522\n\naverage mixing parameter (weights): 0.300128 +/- 0.00110844\naverage weight of an internal link 4.81334 +/- 1.93437\naverage weight of an external link 4.79673 +/- 1.89355\n\n\n"
+  }
+ ],
+ "generation_failures": []
+}

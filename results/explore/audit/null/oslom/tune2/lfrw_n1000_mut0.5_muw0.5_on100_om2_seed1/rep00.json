@@ -1,0 +1,9 @@
+{
+ "method": "oslom",
+ "dataset": "tune2",
+ "net_id": "lfrw_n1000_mut0.5_muw0.5_on100_om2_seed1",
+ "status": "error",
+ "exit_code": 1,
+ "time_limit": 7200,
+ "seconds": 51.132495641708374
+}

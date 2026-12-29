@@ -1,0 +1,299 @@
+{
+ "status": "ok",
+ "kind": "null",
+ "dataset": "ego_tw",
+ "net_id": "tw_044",
+ "method": "slpa",
+ "n": 147,
+ "cover_source": "E34",
+ "cover": [
+  [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   116,
+   117,
+   118,
+   119,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   144,
+   146
+  ]
+ ],
+ "detector_error": null,
+ "alpha": 0.02,
+ "floor": 0.5,
+ "kept": 0,
+ "kept_folds": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "folds": [
+  {
+   "fold": 0,
+   "nodes": 30,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 1,
+   "nodes": 30,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 2,
+   "nodes": 29,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 3,
+   "nodes": 29,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  },
+  {
+   "fold": 4,
+   "nodes": 29,
+   "K": 1,
+   "kept": 0,
+   "detector_error": null
+  }
+ ],
+ "thresholds": {
+  "NR": null,
+  "RAWP": null,
+  "NR_BH": null,
+  "NR_COMP": null,
+  "NR_JOINT": null,
+  "NR_JMEAN": null,
+  "NR_JUNW": null,
+  "FT13": 1.3010299956639813,
+  "FT05": 0.5,
+  "FN": 0.5
+ },
+ "adds": {
+  "NR": [],
+  "RAWP": [],
+  "NR_BH": [],
+  "NR_COMP": [],
+  "NR_JOINT": [],
+  "NR_JMEAN": [],
+  "NR_JUNW": [],
+  "FT13": [],
+  "FT05": [],
+  "FN": []
+ },
+ "preservation": [],
+ "seconds": {
+  "base": {},
+  "folds": {
+   "redraw": 0.17520959803368896,
+   "detect": 1.6978126037865877
+  },
+  "total": 3.0301584710832685
+ },
+ "repro": {
+  "NR": {
+   "adds": true,
+   "threshold": true
+  },
+  "RAWP": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT13": {
+   "adds": true,
+   "threshold": true
+  },
+  "FN": {
+   "adds": true,
+   "threshold": true
+  },
+  "FT05": {
+   "adds": true,
+   "threshold": true
+  }
+ },
+ "F_size": 147,
+ "rates": {
+  "NR": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "RAWP": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_BH": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_COMP": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_JOINT": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_JMEAN": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "NR_JUNW": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "FT13": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "FT05": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  },
+  "FN": {
+   "F_nodes": 0.0,
+   "F_added": 0
+  }
+ }
+}

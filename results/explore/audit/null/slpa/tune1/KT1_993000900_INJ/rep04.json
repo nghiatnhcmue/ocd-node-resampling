@@ -1,0 +1,52 @@
+{
+ "status": "ok",
+ "method": "slpa",
+ "dataset": "tune1",
+ "net_id": "KT1_993000900_INJ",
+ "rep": 4,
+ "data": {
+  "n_communities": 2,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 1,
+  "sizes": [
+   2
+  ],
+  "inside": {
+   "n": 2,
+   "rate": 1.0
+  },
+  "outside": {
+   "n": 998,
+   "rate": 0.009018036072144289
+  },
+  "bins": {
+   "2-4": {
+    "sets": 1,
+    "pass": 1,
+    "pairs": 2,
+    "inside_hits": 2
+   },
+   "5-20": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   },
+   ">20": {
+    "sets": 0,
+    "pass": 0,
+    "pairs": 0,
+    "inside_hits": 0
+   }
+  },
+  "nodes_with_adds": 0.009
+ },
+ "fixed": {
+  "n_communities": 1,
+  "dropped_single": 0,
+  "dropped_large": 1,
+  "kept": 0,
+  "sizes": []
+ }
+}
