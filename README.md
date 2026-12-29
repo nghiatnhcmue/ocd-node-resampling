@@ -86,7 +86,7 @@ Run from the repository root. Finished jobs are skipped, so an interrupted run c
 | Gate for heavy external edges | `python3 -m experiments.q1_gate dev`, `score dev`, `choose`, `held`, `score held`, then `report` | `results/q1/G7.md` |
 | FAR bound and simulation | `python3 -m experiments.q1_theory sim` and `real` | `results/q1/THEORY.md` |
 
-`results/q1/SUMMARY.md` collects the results of G1 to G7. The plans (`PLAN_*.md`) sit next to the reports. The scripts `experiments/q1_check*.py` recompute the reported numbers from the raw files with separate code.
+`results/q1/SUMMARY.md` collects the results of G1 to G7. Each of these experiments has a plan written before the run (for example `PLAN_G4.md`) and a report (`G4.md`). To check the main numbers in the reports, run `experiments/q1_check*.py`; these scripts recompute them from the raw result files, and for G6 also run a few jobs again.
 
 Summary file and figures:
 
