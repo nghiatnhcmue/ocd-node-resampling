@@ -2,7 +2,7 @@
 
 Code, data and results for adding missing memberships to overlapping community covers.
 
-- **Authors:** Ngoc-Nghia Tran, Gia-Huy Tran, Nguyen Minh Hai, Quang-Thinh Bui
+- **Authors:** Ngoc-Nghia Tran, Hung C. Nguyen, Nguyen Minh Hai, Quang-Thinh Bui
 
 ## Method
 
